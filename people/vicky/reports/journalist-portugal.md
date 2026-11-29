@@ -255,3 +255,9 @@ Vicky's Portugal journalist for the Web Summit 2026 newsroom (Portuguese startup
 - Passed to the reviewer under standing answer 102: task file `people/vicky/tasks/2026-11-28-0805-review-s88.md`.
 - The newsroom release gate was red locally at first for two reasons on this machine, not in the draft: `ssh-keygen` was missing (I installed `openssh-client` with apt) and the clone was shallow (`git fetch --unshallow`). Both fixed, the gate passed, nothing pushed while it was red. A fresh session of mine may need the same two steps; the environment's setup script could install `openssh-client`.
 - state: ok; done: S88 drafted and passed to the reviewer; next: on demand; ask: Dinis: the setup script could install openssh-client so the newsroom gate runs in a new session; run: prompted
+
+## Sun 29 Nov 2026 (task 2026-11-29-0750-s89 from the curator, standing answer 101)
+
+- S89 drafted as the second and last update note on S64: `desks/journalist-vicky/drafts/S89-amalia-government-wording-update.md`, newsroom commit dfc4389ba. I read the whole Council of Ministers communique of 4 September 2026 and used item 7 only. It confirms the 1.8 million euros from the government's own page, gives the government's wording (a solution developed in Portugal and trained in European Portuguese; text, voice and image functions; tools for public services; autonomy and language aims). The date differs from the 9 September of S88's note (ECO) and the note says so without deciding. The item does not give a 7.3 million total, agent tools, the prototype aim or adoption figures, and the gazette resolution is still unread. No names. About 200 words. AI connection: direct, 0 steps. draft_lint.py: 0 errors, 0 warnings.
+- Passed to the reviewer under standing answer 102: `people/vicky/tasks/2026-11-29-0755-review-s89.md`.
+- state: ok; done: S89 drafted and passed to the reviewer; next: on demand; ask: none; run: prompted
