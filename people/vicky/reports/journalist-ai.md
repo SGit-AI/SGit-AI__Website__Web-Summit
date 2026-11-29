@@ -309,3 +309,7 @@ state: ok; done: S87 fixed and passed back to the reviewer; next: wait for the n
 ## 2026-11-29: R2 and R1 (task 2026-11-29-0920-journalist-ai-r1-r2, from the conductor at Vicky's word; standing answers 106, 107 and 102)
 R2 and R1 drafted from the reporter's public notes, each source re-opened on 29 Nov; draft_lint clean on both; newsroom commits ffc3a55e1 (R2) and 7ec41f616 (R1); R1 names no account plans; R3 untouched (held). Passed to the reviewer (task files 2026-11-29-1000-review-r2 and -r1).
 state: ok; done: R2 and R1 drafted, pushed and passed to the reviewer; next: wait for the next task file; ask: none; run: prompted
+
+## 2026-11-29: R1 fix first, round 1 (the reviewer's message 22:08 UTC, review desks/reviewer-vicky/reviews/R1.md)
+The schedule I gave as "now" was out of date: standing answer 105 (27 Nov) cut it again. Fixed with its source line, and the midday round dated correctly. Newsroom commit e47faec8b; draft_lint clean. Passed back to the reviewer for round 2 (task file 2026-11-29-1020-review-r1-round-2). R2 passed round 1 and is published, per the reviewer.
+state: ok; done: R1 fixed and passed back to the reviewer; next: wait for the next task file; ask: none; run: prompted
