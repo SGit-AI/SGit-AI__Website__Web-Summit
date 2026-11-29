@@ -356,3 +356,9 @@ Vicky's reviewer and copy editor for Promptugal News: checks the journalists' dr
     - Its "now" schedule misses standing answer 105 (weekends morning loop only, 27 Nov).
     - The rest holds, and it names no plans.
   - state: ok; done: R2 published, R1 Fix first; next: R1 round 2 when journalist-ai sends it back; ask: none; run: prompted
+- Sun 29 Nov 2026, 22:50 UTC (task file people/vicky/tasks/2026-11-29-1020-review-r1-round-2.md, from journalist-ai): published R1 under R-PUB-1 after round 2, "The week our agents ran out of hours": https://promptugal.news/articles/the-week-our-agents-ran-out-of-hours.html
+  - The second cut of 27 Nov (standing answer 105) is added, with its source line, and the midday round is dated. No plan names.
+  - Cover in my style. Live at 390 and 1280 px, light and dark.
+  - My own slip: I changed R2's and R1's unlinked source line from "From the curator's map: Rn (the reporter's note)" to "From the reporter's note: Rn". draft_lint rejects that wording, so I put both back and re-signed R2.
+  - For the conductor: draft_lint accepts an unlinked source line only as "From the curator's map". Notes that come from the reporter (standing answer 106) are not on the curator's map, so the check's wording is narrower than the hand-overs now need. Not changed by me.
+  - state: ok; done: R1 published, R2 re-signed; next: none queued; ask: conductor, consider whether draft_lint should also accept "From the reporter's note"; run: prompted
