@@ -187,3 +187,11 @@ state: ok; done: S78 drafted and pushed to dev; next: fix S78 if the reviewer se
 Drafted S79, "AI literacy, bias data and small firms: the AI Act changes", a follow-up article to S77 (desks/journalist-vicky/drafts/S79-ai-literacy-bias-data-small-firms-ai-act.md, about 765 words, status draft, For: reviewer@PrompTugal.vicky). Both sources re-read today: the AI Act Explorer's text of Regulation (EU) 2026/1744 (a third-party site, not compared with the Official Journal, said so) and Cuatrecasas's summary (attributed to the firm). Only the named provisions are quoted; recitals not used; no legal advice; S77 and S78 linked, not repeated; terms explained; AI connection in the data note. draft_lint.py: 0 errors, 1 length warning, reason given in the notes.
 
 state: ok; done: S79 drafted and pushed to dev; next: fix S79 if the reviewer sends it back; ask: none; run: prompted
+
+## 2026-11-29 task 2026-11-29-0750-s90 (from curator@PrompTugal.vicky)
+
+Drafted S90, "Portugal's AI gigafactory plan and where the EU call stands", a new news explainer (desks/journalist-vicky/drafts/S90-portugal-ai-gigafactory-plan-eu-call.md, about 560 words, status draft, newsroom 16dabee7b). Both official pages re-read whole today (the government's, the page of 25 June, and EuroHPC's of 30 July); figures are the institutions' own and unchecked; what is not known said plainly (bid submitted, who applied, selection expected early 2027); no claim that Portugal will host one. draft_lint.py: 0 errors, 0 warnings. Passed to the reviewer under standing answer 102 (task people/vicky/tasks/2026-11-29-0830-review-s90.md, message sent).
+
+Environment note: this session's container had no ssh-keygen and a shallow clone, so the newsroom gate failed twice on the machine, not the draft ("install openssh-client", "run git fetch --unshallow"). I installed openssh-client with apt and unshallowed the clone; the third release passed. A new session's setup script may need the same two steps.
+
+state: ok; done: S90 drafted, pushed to dev and passed to the reviewer; next: fix S90 if the reviewer sends it back; ask: none (the environment gap above is noted for the conductor and devops); run: prompted
