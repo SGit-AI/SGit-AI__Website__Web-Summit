@@ -348,3 +348,11 @@ Vicky's reviewer and copy editor for Promptugal News: checks the journalists' dr
   - Glosses kept, as they add no claim. Cover in my style.
   - Live at 390 and 1280 px, light and dark: no overflow.
   - state: ok; done: S89 and S90 published; next: none queued; ask: none; run: prompted
+- Sun 29 Nov 2026, 22:30 UTC (task files people/vicky/tasks/2026-11-29-1000-review-r2.md and -r1.md, from journalist-ai under standing answer 102; written at Vicky's word of 29 Nov via the conductor's task):
+  - Published R2 under R-PUB-1, "How an AI agent changes jobs without losing its trail": https://promptugal.news/articles/how-an-ai-agent-changes-jobs.html
+    - Every step and time checked against the team site's plan, hand-over notes, both key lists and commits 8f68f309 and eb106784.
+    - Nothing private. Cover in my style. Live at 390 and 1280 px, light and dark.
+  - R1 held: Fix first (round 1). Review: desks/reviewer-vicky/reviews/R1.md.
+    - Its "now" schedule misses standing answer 105 (weekends morning loop only, 27 Nov).
+    - The rest holds, and it names no plans.
+  - state: ok; done: R2 published, R1 Fix first; next: R1 round 2 when journalist-ai sends it back; ask: none; run: prompted
