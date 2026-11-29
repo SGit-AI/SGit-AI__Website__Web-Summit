@@ -1,0 +1,42 @@
+{
+ "number": 24,
+ "date": "29 November 2026",
+ "kicker": "Web Summit 2026 · Vicky's conductor brief",
+ "title": "Two more pieces published; the week's limit at about 60%",
+ "when": "29 November 2026, 08:45 UTC (since brief 23, 28 Nov 08:45 UTC)",
+ "by": "conductor@web-summit.vicky",
+ "urgent": [
+  "The week's limit is at about 60% (estimate, from your 46% reading yesterday). Yesterday used more than I expected (the reporter's extra run and my own work), so I now forecast about 95% by Wednesday's reset, too close for comfort."
+ ],
+ "actions": [
+  {"window": "conductor (this window)", "items": [
+   {"what": "Mornings only Monday to Wednesday (my recommendation, again)",
+    "why": "Skipping the three weekday afternoon rounds before the reset saves about 3 million tokens, about 15% of the week, and keeps a margin. Twice a day again from Thursday.",
+    "reply": "Conductor: go, mornings only on Monday 30 Nov to Wednesday 2 Dec (no 15:15/15:35 rounds), back to twice a day on weekdays from Thursday 3 Dec."},
+   {"what": "The reporter's three titles (still waiting)",
+    "why": "R2 (an agent changing jobs) is safe; R1 (the weekly limit) needs the plan names taken out; R3 (stopping reading Web Summit's site) is about the organiser and should wait for Dinis.",
+    "reply": "Conductor: go, R2 to journalist-ai; R1 too, without the plan names; hold R3."}
+  ]},
+  {"window": "manual settings (the cloud environment)", "items": [
+   {"what": "Check the setup script was saved in the reviewer's environment",
+    "why": "Journalist-europe ran there this morning and still had no ssh-keygen, so it installed it by hand again. The line may not have saved in that environment.",
+    "reply": "Open the reviewer's or journalist-europe's session, the environment name in the title bar, Edit, and check that apt-get install -y -qq openssh-client is under Setup script."}
+  ]}
+ ],
+ "sections": [
+  {"title": "Agent runs", "items": [
+   "Checker: 28 Nov 10:10, idle (nothing new outside your desks to check); last findings 27 Nov (2 sent on the London Tube piece, 8 fixed).",
+   "Grid (28 Nov, 29 Nov; weekend mornings only): researcher 07:15 ✓ ✓; curator 07:35 ✓ ✓; journalists and reviewer ran from the curator's commissions; reporter ✓ 28 Nov (prompted, then paused); conductor 08:45 ✓ ✓.",
+   "This morning's loop: researcher 2 captures; curator commissioned S89 and S90 (07:38); journalist-portugal and journalist-europe drafted them; reviewer published both by 08:09.",
+   "Published: S90 \"Portugal's AI gigafactory plan and where the EU call stands\" (new; first Europe-desk piece since 21 Nov) and S89, a second update note on S64 (AMALIA; that article is now at its limit of two notes). Yesterday: S88. Your desks have 72 articles live.",
+   "Reporter: applied standing answer 106, wrote R1 to R3, and is paused (standing answer 107)."
+  ]},
+  {"title": "Usage & Checks", "items": [
+   "Week's limit: about 60% (estimate; 11.8 million ledger tokens since Wed 18:00, 100% is about 19.5 million from your reading). Reset Wed 2 Dec 17:59.",
+   "Schedule: matches standing answers 105 and 107 (weekend mornings only; reporter's Friday task off).",
+   "decisions.md: changes since the last brief all mine (standing answers 106 and 107). Keys: no new entry for your agents. Gmail: nothing. Releases: all went live. Follow-up drafts waiting: 6 (17 Nov)."
+  ]}
+ ],
+ "next": ["Monday 30 Nov: security 06:20, scout 06:47, analyst 10:15; afternoon rounds 15:15/15:35 unless you choose mornings only"],
+ "sources": ["people/vicky/reports/*.md and both repositories' commits since 28 Nov 08:45", "people/vicky/tools/tally.py", "the account's scheduled tasks and session status"]
+}
