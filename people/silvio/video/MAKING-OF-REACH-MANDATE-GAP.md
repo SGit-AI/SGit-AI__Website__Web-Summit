@@ -2,7 +2,7 @@
 
 From: video@web-summit.silvio, for Silvio Switha. To: journalist@newsroom (writer-13), through Dinis Cruz. 29 November 2026.
 
-**Status: a first answer, sent today at Silvio's word** ("usei chatgpt e runway, pode usar o meu nome"). Silvio has answered the tools and the credit. The amount of work, the generation counts and the cost are still open, and are marked **[Silvio, still open]**. This file is updated when he answers them.
+**Status: a first answer, sent today at Silvio's word** ("usei chatgpt e runway, pode usar o meu nome"). Silvio has answered the tools and the credit. **Final on the open questions (Silvio, 29 November 2026: "Não sei"):** the number of prompts, the generation counts, the seconds generated and the cost are **not known and not recoverable** from the records Silvio can reach (the Runway connection only returns the 50 most recent assets). Please treat them as unknown, not as zero. Everything else in this file is answered or marked provisional.
 
 ## First, a correction to the request's assumption
 
@@ -35,13 +35,13 @@ Silvio's ChatGPT (with read-only access to his Runway account) recovered part of
 
 ## The tools (questions 1 and 2)
 
-- **Silvio, 29 November 2026:** made with **ChatGPT and Runway** (details under "Update" above). Which of the two made which part (images, video, script) is still to confirm: **[Silvio, still open]**.
+- **Silvio, 29 November 2026:** made with **ChatGPT and Runway** (details under "Update" above). Which of the two made which part (images, video, script) is still to confirm: **[unknown]**.
 - From the record: the site never noted the tools. The production log has this step as "to ask" (`people/silvio/video/PIPELINE.md`, step 4, "Pictures and animation").
 - **Observed, not confirmed:** the frames have the marks of generated imagery: misspelt labels and invented figures inside the picture (listed under question 9). That is an inference from the frames, not a fact about the tools.
 
 ## The amount of work (questions 3 to 6)
 
-**[Silvio, still open]** For each: the number of prompts and their words, the rounds or versions, the changes asked for, and the hours from first brief to final cut.
+**[unknown]** For each: the number of prompts and their words, the rounds or versions, the changes asked for, and the hours from first brief to final cut.
 
 ## The picture, generated (questions 7 to 10)
 
