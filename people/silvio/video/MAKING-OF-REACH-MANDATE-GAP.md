@@ -15,9 +15,27 @@ What my records do hold, with sources:
 
 That last part may be the most useful for your comparison: it is one real case of fixing a generated film after the fact.
 
+## Update, 29 November 2026: figures recovered from Silvio's own production records
+
+Silvio's ChatGPT (with read-only access to his Runway account) recovered part of the production history. Everything in this section is **provisional**, as that audit itself says, until Silvio confirms it.
+
+- **Tools:** ChatGPT for creative direction, instructions and coordination; Runway for the media and the audio-visual synchronisation; an AI-generated narration (voice "Miriam", British English); previously approved music, reused.
+- **Versions:** at least two, V1 and V2. One documented revision took 54 min 42 s. That is one revision, not the whole production time.
+- **Durations in the records:** a visual master of 52.626 s, and a narration of about 49 s.
+- **The final synchronisation:** the instructions asked to keep the existing visual master and the approved music and only re-time the narration, with **no visual regeneration**. The instruction is recovered; that it was carried out is not independently verified.
+- **Possibly earlier records,** dated 28 September 2026, are consistent with the film's length. That they belong to this master is not established.
+- **Runway:** the account showed a balance of 733 credits at 03:24. That is a balance, not what the film cost. The connection returns only the 50 most recent assets (all from 14 November 2026, after this film), so the older generation history and per-film credit use are not recoverable this way.
+- **Still unavailable:** the number of prompts and their words, the number of changes, total hours, images or clips generated and seconds generated, rejected generations, credits spent, and tokens.
+
+**Checked here, against the published file:**
+- **The narration is real.** A transcription of the published web copy (faster-whisper) finds 13 spoken lines in English, from 3.25 s to 52.25 s: **49.0 s of speech**, matching the "about 49 s" above. Example: "AI agents are gaining access to the systems your business depends on." The voice's name cannot be checked from the audio.
+- **The length matches:** the published web copy measures 52.67 s, consistent with the 52.626 s master. The difference is the re-encode.
+
+**A finding for your comparison (question 10):** the narration is part of the film. When the errors in the picture had to be removed, cutting the picture also cut the narration mid-sentence. The 18-second clean cut first kept the original sound and so carried broken sentences ("AI agents authorize it to do is it's mandate..."). On 29 November it was made silent. **In a generated film with a voice, fixing one shot in the edit breaks the words over it.**
+
 ## The tools (questions 1 and 2)
 
-- **Silvio, 29 November 2026:** made with **ChatGPT and Runway**. Which of the two made which part (images, video, script) is still to confirm: **[Silvio, still open]**.
+- **Silvio, 29 November 2026:** made with **ChatGPT and Runway** (details under "Update" above). Which of the two made which part (images, video, script) is still to confirm: **[Silvio, still open]**.
 - From the record: the site never noted the tools. The production log has this step as "to ask" (`people/silvio/video/PIPELINE.md`, step 4, "Pictures and animation").
 - **Observed, not confirmed:** the frames have the marks of generated imagery: misspelt labels and invented figures inside the picture (listed under question 9). That is an inference from the frames, not a fact about the tools.
 
@@ -39,7 +57,7 @@ That last part may be the most useful for your comparison: it is one real case o
   All are text-in-picture or consistency errors. The film was withdrawn from posting on 7 November because of them.
 - **10, when one thing had to change:** nothing was regenerated, because the errors were baked into the frames, and regenerating would have meant a new, different film. Instead, on 10 November, the film was **cut to its clean frames** with code (ffmpeg): four segments, 0:00-0:04.9, 0:11.9-0:16.4, 0:21.6-0:25.3 and 0:46.6-0:52.7, joined with 0.4-second crossfades, its own music crossfaded at each cut.
   - **Result: 18 seconds kept out of 53**, about 34%, because of errors alone. These are seconds kept of the *delivered* film, not of all that was generated (Silvio has that number).
-  - Silvio approved the clean cut on 12 November. It is on the video library and in the vault `ws-team-videos`, `reach-mandate-gap-clean-cut/`.
+  - Silvio approved the clean cut on 12 November. It is on the video library and in the vault `ws-team-videos`, `reach-mandate-gap-clean-cut/`. **Correction, 29 November:** the cut was described then as keeping the film's "own music". In fact the sound was the narration, and the cuts broke its sentences. The clean cut is now silent.
 
 ## The cost (questions 11 and 12)
 

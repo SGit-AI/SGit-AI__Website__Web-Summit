@@ -22,7 +22,7 @@ For the iMac when the screen should play everything, not one film on repeat. **O
 | # | Film | Length | File in the vault (EN) |
 |---|---|---|---|
 | 1 | What is RiskMandate (the stand loop) | 1:07 | `stand-loop-what-is-riskmandate/what-is-riskmandate-stand-loop-67s-en-english.mp4` |
-| 1b | Reach, Mandate, Gap (the clean cut; added 12 November at Silvio's yes) | 0:18 | `reach-mandate-gap-clean-cut/reach-mandate-gap-clean-cut-18s-en.mp4` (its own music; mute it) |
+| 1b | Reach, Mandate, Gap (the clean cut; added 12 November at Silvio's yes) | 0:18 | `reach-mandate-gap-clean-cut/reach-mandate-gap-clean-cut-18s-en.mp4` (silent since 29 November: the cuts broke the original's narration) |
 | 2 | Four real cases, and the gap closed | 0:56 | `four-real-cases-and-the-gap-closed/four-real-cases-and-the-gap-closed-56s-en.mp4` |
 | 3 | The AI agent beyond its mandate | 0:19 | `with-and-without-riskmandate/the-ai-agent-beyond-its-mandate-19s-en.mp4` |
 | 4 | The access that stayed | 0:19 | `with-and-without-riskmandate/the-access-that-stayed-after-offboarding-19s-en.mp4` |
