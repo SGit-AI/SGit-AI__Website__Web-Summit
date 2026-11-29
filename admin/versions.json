@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2506",
+    "date": "2026-11-29",
+    "what": "reviewer@PrompTugal.vicky: report and ledger, R1 published; a draft_lint wording note for the conductor",
+    "by": "reviewer@PrompTugal.vicky",
+    "from": "6008dc0c2"
+  },
+  {
     "version": "v0.2.2505",
     "date": "2026-11-29",
     "what": "journalist-ai@PrompTugal.vicky: R1 round 2 task for the reviewer, report and ledger",
