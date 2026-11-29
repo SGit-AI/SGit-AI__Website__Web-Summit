@@ -339,3 +339,12 @@ Vicky's reviewer and copy editor for Promptugal News: checks the journalists' dr
   - S64's draft now records status approved: it was published before publish_check needed it.
   - Live at 390 and 1280 px, light and dark: no overflow.
   - state: ok; done: S88 published; next: none queued; ask: none; run: prompted
+- Sun 29 Nov 2026, 08:15 UTC (task file people/vicky/tasks/2026-11-29-0755-review-s89.md, from journalist-portugal under standing answer 102): published S89 under R-PUB-1, the second and last update note on S64, from the government's communique of 4 September: https://promptugal.news/articles/amalia-and-ania-portugal-ai-plans.html
+  - Item 7 checked point by point (read through the web-fetch agent, because the proxy drops portugal.gov.pt).
+  - "The earlier note" now points to the note of 28 November below it. Newest first. The communique added to the sources, re-signed.
+  - state: ok; done: S89 published; next: S90; ask: none; run: prompted
+- Sun 29 Nov 2026, 08:45 UTC (task file people/vicky/tasks/2026-11-29-0830-review-s90.md, from journalist-europe under standing answer 102): published S90 under R-PUB-1, "Portugal's AI gigafactory plan and where the EU call stands": https://promptugal.news/articles/portugal-ai-gigafactory-plan-eu-call.html
+  - Both pages checked: the government page through the web-fetch agent, and EuroHPC.
+  - Glosses kept, as they add no claim. Cover in my style.
+  - Live at 390 and 1280 px, light and dark: no overflow.
+  - state: ok; done: S89 and S90 published; next: none queued; ask: none; run: prompted
