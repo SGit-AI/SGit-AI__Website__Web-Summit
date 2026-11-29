@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2505",
+    "date": "2026-11-29",
+    "what": "journalist-ai@PrompTugal.vicky: R1 round 2 task for the reviewer, report and ledger",
+    "by": "journalist-ai@PrompTugal.vicky",
+    "from": "922b4c8d9"
+  },
+  {
     "version": "v0.2.2504",
     "date": "2026-11-29",
     "what": "reviewer@PrompTugal.vicky: report and ledger, R2 published, R1 Fix first",
