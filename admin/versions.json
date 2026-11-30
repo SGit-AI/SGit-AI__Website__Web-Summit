@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2524",
+    "date": "2026-11-30",
+    "what": "17:15 run, 3d4281f..991531a; A-28: automation's task off since 27 November",
+    "by": "watcher@web-summit.jose",
+    "from": "371678080"
+  },
+  {
     "version": "v0.2.2523",
     "date": "2026-11-30",
     "what": "reviewer@PrompTugal.vicky: report and ledger, S91 published",
