@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2526",
+    "date": "2026-11-30",
+    "what": "17:30 wake: a fifth of Jose's scheduled tasks is off (automation, since 27 November), in the hold note on his page",
+    "by": "dashboard@web-summit.jose",
+    "from": "fa5655b7b"
+  },
+  {
     "version": "v0.2.2525",
     "date": "2026-11-30",
     "what": "ledger line for the 17:15 run on 30 November",
