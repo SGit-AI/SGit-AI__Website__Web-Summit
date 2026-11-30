@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2516",
+    "date": "2026-11-30",
+    "what": "reporter@PrompTugal.vicky: applied SA109 (work to vault A only); prompts file and report",
+    "by": "reporter@PrompTugal.vicky",
+    "from": "57244f73b"
+  },
+  {
     "version": "v0.2.2515",
     "date": "2026-11-30",
     "what": "standing answer 109, the reporter's work private; R1 and R2 withdrawn",
