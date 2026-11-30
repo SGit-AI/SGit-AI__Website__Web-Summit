@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2515",
+    "date": "2026-11-30",
+    "what": "standing answer 109, the reporter's work private; R1 and R2 withdrawn",
+    "by": "conductor@web-summit.vicky",
+    "from": "67cc4c9e3"
+  },
+  {
     "version": "v0.2.2514",
     "date": "2026-11-30",
     "what": "draft_lint accepts \"From the reporter's note: Rn\" as an unlinked source line",
