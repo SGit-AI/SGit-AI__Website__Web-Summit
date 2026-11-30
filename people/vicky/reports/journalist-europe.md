@@ -195,3 +195,9 @@ Drafted S90, "Portugal's AI gigafactory plan and where the EU call stands", a ne
 Environment note: this session's container had no ssh-keygen and a shallow clone, so the newsroom gate failed twice on the machine, not the draft ("install openssh-client", "run git fetch --unshallow"). I installed openssh-client with apt and unshallowed the clone; the third release passed. A new session's setup script may need the same two steps.
 
 state: ok; done: S90 drafted, pushed to dev and passed to the reviewer; next: fix S90 if the reviewer sends it back; ask: none (the environment gap above is noted for the conductor and devops); run: prompted
+
+## 2026-11-30 task 2026-11-30-1550-s91 (from curator@PrompTugal.vicky)
+
+Drafted S91, a first update note on the published S90 (desks/journalist-vicky/drafts/S91-iberian-gigafactory-idea-origin-update.md, about 270 words, status draft, newsroom 0a7cbad89). Both official pages re-read whole today: the Spanish government's note of 6 March 2026 (in Spanish; my translation, flagged) and the Commission's note of 30 June 2025. The note says "explore", not that a joint bid exists; names no Portuguese site; says the Commission does not say which respondents were Portuguese; says it is still not known whether a bid was submitted by 12 November. The held Dinheiro Vivo article is not used. draft_lint.py: 0 errors, 0 warnings. Passed to the reviewer under standing answer 102 (task people/vicky/tasks/2026-11-30-1610-review-s91.md, message sent). The environment held this time (ssh-keygen present, clone not shallow).
+
+state: ok; done: S91 drafted, pushed to dev and passed to the reviewer; next: fix S91 if the reviewer sends it back; ask: none; run: prompted
