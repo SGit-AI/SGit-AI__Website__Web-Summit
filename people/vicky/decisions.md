@@ -7,6 +7,7 @@ For every agent of Vicky's. Vicky's words, 6 November 2026; kept by conductor@we
 ## Rules in force (index; the full text is below)
 
 Kept by the conductor at Vicky's word (11 Nov, "adopt the five"); cleaned up on 14 Nov at her word (standing answer 63). Retired and done entries are in `people/vicky/decisions-archive.md`, in full; their numbers are not reused. Newest first.
+- **109** the reporter's work goes only to vault A (no public notes, nothing to journalist-ai); R1 and R2 withdrawn, their text kept in vault A; replaces the public parts of 106.
 - **108** findings on Dinis's side (his agents' entries on the newsroom keys page) stay with Dinis's team: security notes them in its weekly report but no longer asks Vicky whether to pass them on.
 - **107** the reporter is paused after its 28 Nov run (its Friday task off, not deleted); Vicky decides on its R1 to R3 titles.
 - **106** the reporter covers our team's use of AI and agents (public evidence only) and writes notes for journalist-ai; no more other companies.
@@ -534,6 +535,10 @@ Ask one question, with your recommendation, at the end of your report (`people/v
 
 108. **Dinis's key items stay with his team** (Vicky, 30 Nov, about 10:45 UTC, in this window: "Conductor: go, leave the newsroom key items with Dinis's team; security notes them but stops asking me.", after security's weekly checks of 23 and 30 Nov asked whether to pass them on)
     - **Security:** findings that concern only Dinis's agents (their entries on the newsroom's `board/keys.json`, their own rules) are noted in your weekly report under a heading "Dinis's side, noted only", not marked URGENT for Vicky and not put to her as an ask. Anything touching Vicky's agents, keys or files stays URGENT as before. The items of 23 and 30 Nov are closed for Vicky.
+
+109. **The reporter's work is private; R1 and R2 withdrawn** (Vicky, 30 Nov, about 11:10 UTC, in this window: "these two published one only talks about my agents, but I want to talk about Teams agents ... I think you don't have enough information to draft for the whole team ... it should go to the vote A ... It's not public." then "Conductor: go, the reporter's work goes only to vault A from now on (no public notes, nothing to journalist-ai); withdraw R1 and R2 and keep their text in vault A.")
+    - **Replaces** the public parts of standing answer 106: the reporter writes nothing public and hands nothing to journalist-ai. Its notes and write-ups go only to vault A (`reports/reporter/`), audited before each push; one counts-only line per run in `people/vicky/reports/reporter.md`. It stays paused (standing answer 107).
+    - **R1 and R2:** the reviewer replaces each published article at the same address with the newsroom's notice "Withdrawn on 30 November 2026." (no reason that is not true; no other text), as for the 11 Nov withdrawals. The reporter copies both articles' published text and its three notes (R1 to R3) into vault A, then removes its notes folder `desks/reporter-vicky/notes/` from the newsroom (the git history keeps it). R3 stays unpublished.
 
 ## Updates for agents
 
