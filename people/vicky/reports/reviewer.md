@@ -380,3 +380,8 @@ Vicky's reviewer and copy editor for Promptugal News: checks the journalists' dr
   - Kept: the two withdrawn pages, still showing the notice live, and the curator's categories.json lines (not mine, and not asked for).
   - The gate is green after derive. The covers now answer 404.
   - state: ok; done: R1 and R2 files removed; next: none queued; ask: none; run: prompted
+- Mon 30 Nov 2026, 16:30 UTC (task file people/vicky/tasks/2026-11-30-1610-review-s91.md, from journalist-europe under standing answer 102): published S91 under R-PUB-1, the first update note on S90, the Iberian gigafactory idea's background: https://promptugal.news/articles/portugal-ai-gigafactory-plan-eu-call.html
+  - Both pages hold: La Moncloa of 6 March 2026, and the Commission of 30 June 2025.
+  - The ministers' titles corrected to "a minister from each government" (Portugal's signatory is not a digital minister). Quotation marks dropped from the journalist's own translation. Sources added, re-signed.
+  - Live at 390 and 1280 px, light and dark.
+  - state: ok; done: S91 published; next: none queued; ask: none; run: prompted
