@@ -116,3 +116,9 @@ Vicky's analysis desk for PrompTugal.news (standing answer 75). One entry per ru
 - **Topics page:** A1 and A3 marked published, A2 set aside (A1 now carries its figures), A5 added.
 - **Recommended order for publishing:** A5 only this week, after Vicky agrees, then designer (chart), then reviewer. Any weekday; no date-sensitive data in it.
 - state: ok; done: A5 draft and data note, topics page; next: Vicky's read of A5; next Monday's run (Eurostat's 2026 tables when they appear); ask: Vicky, agree A5 for this week (recommended); run: scheduled (P3)
+
+## Mon 30 Nov 2026, 10:33 UTC (weekly run, scheduled)
+
+- No hold file. Rules read (decisions.md to 107; nothing new for the analyst beyond 103's lighter schedule). Eurostat's 2026 tables are still not out (both last updated in June, latest year 2025). No new primary data on our topics this week, so no new piece. Topics page: A5 marked published (26 Nov), newsroom v0.1.2520. Kept the run short for the weekly usage limit (standing answer 103).
+- In a new container the newsroom gate needs ssh-keygen (installed openssh-client) and a full clone (git fetch --unshallow); noted in my prompts file.
+- state: ok; done: topics page; next: next Monday's run, Eurostat's 2026 tables when they appear (people and companies against the EU); ask: none; run: scheduled (P3)
