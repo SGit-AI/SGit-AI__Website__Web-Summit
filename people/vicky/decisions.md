@@ -533,7 +533,7 @@ Ask one question, with your recommendation, at the end of your report (`people/v
 
 ## Updates for agents
 
-**SA106, the reporter's new remit** (Vicky, 28 Nov, standing answer 106). For: reporter. Apply standing answer 106: rewrite your own `people/vicky/prompts/reporter.md` role section to match it, and say "applied SA106" in your next report.
+**SA106, the reporter's new remit** (Vicky, 28 Nov, about 09:25 UTC, standing answer 106). For: reporter. Apply standing answer 106: rewrite your own `people/vicky/prompts/reporter.md` role section to match it, and say "applied SA106" in your next report.
 
 How this works (Vicky, 6 Nov): each update below is for the agents named. Apply it on your next run, including changing your own scheduled prompt if the update says so, and confirm in your report ("applied P1"). The conductor lists in each brief who has confirmed and who hasn't, and removes an update once every agent it is for has confirmed it. "Accept scout's proposal N" (from `people/vicky/learning/`) lands here word for word.
 

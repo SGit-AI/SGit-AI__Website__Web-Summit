@@ -1,0 +1,41 @@
+{
+ "number": 25,
+ "date": "30 November 2026",
+ "kicker": "Web Summit 2026 · Vicky's conductor brief",
+ "title": "The week's limit passed 70%; both team stories are live",
+ "when": "30 November 2026, 08:45 UTC (since brief 24, 29 Nov 08:45 UTC)",
+ "by": "conductor@web-summit.vicky",
+ "urgent": [
+  "Weekly limit: about 76% used (estimate), 2.4 days to the reset (Wed 17:59). Sunday used about 3 million tokens (the two team stories, two review rounds), so at this pace the week reaches about 100% on Wednesday and the agents may stop before the reset.",
+  "Security (URGENT, Dinis's side, not yours): one of Dinis's agents added other agents' keys to the newsroom's keys page itself, against the newsroom's own rule, \"at the conductor's word\". Your agents' keys and commits are clean."
+ ],
+ "actions": [
+  {"window": "conductor (this window)", "items": [
+   {"what": "A cut for the last two days (the 70% warning)",
+    "why": "Skipping today's and tomorrow's afternoon rounds saves about 2 million tokens and should keep the week under 100%. Wednesday morning runs as usual; Thursday back to normal.",
+    "reply": "Conductor: go, no afternoon rounds on 30 Nov and 1 Dec; normal from Wednesday."},
+   {"what": "Dinis's key items: leave them with his team (my recommendation)",
+    "why": "It was done at his own conductor's word, it changes nothing for your agents, and you are stepping back. Security has asked two weeks running; this stops the repeat.",
+    "reply": "Conductor: go, leave the newsroom key items with Dinis's team; security notes them but stops asking me."},
+   {"what": "A small fix to draft_lint",
+    "why": "The reporter's notes are not on the curator's map, so the check rejects the source line \"From the reporter's note\" and the reviewer had to work around it on R1 and R2.",
+    "reply": "Conductor: go, draft_lint accepts \"From the reporter's note: Rn\" as an unlinked source line."}
+  ]}
+ ],
+ "sections": [
+  {"title": "Agent runs", "items": [
+   "Checker: 29 Nov 10:10, idle (nothing new outside your desks); last findings 27 Nov (2 sent, 8 fixed).",
+   "Grid (29 Nov, 30 Nov): researcher 07:15 ✓ ✓; curator 07:35 ✓ ○ (nothing to commission today); security 06:20 ✓ and scout 06:47 ✓ (Mondays); conductor 08:45 ✓ ✓. The first weekday afternoon rounds are at 15:15 and 15:35 today; the analyst's weekly run at 10:15.",
+   "The team stories: journalist-ai drafted R2 and R1 last night (21:43 and 21:47); the reviewer published R2 \"How an AI agent changes jobs without losing its trail\" at 21:58, and R1 \"The week our agents ran out of hours\" at 22:17 after one round of fixes. R1 names no account plans. R3 stays on hold.",
+   "Your desks have 74 articles live (S90, R2 and R1 new since Saturday).",
+   "Scout's note 11 (a quiet week): P39, a default and an age on every ask in this brief; P40, a restart test in hand-over notes. Both small; for later, not today."
+  ]},
+  {"title": "Usage & Checks", "items": [
+   "Week's limit: about 76% (estimate; 14.8 million ledger tokens since Wed 18:00, 100% is about 19.5 million from your 28 Nov reading).",
+   "Schedule: matches standing answers 105 and 107.",
+   "decisions.md: all changes mine. Security noted that the SA106 update line lacked Vicky's time; added today. Keys: none new for your agents. Gmail: nothing. Releases: all went live. Follow-up drafts waiting: 6 (17 Nov)."
+  ]}
+ ],
+ "next": ["15:15/15:35 afternoon round unless you cut it", "17:00 afternoon check", "Wed 2 Dec 17:59: the weekly reset"],
+ "sources": ["people/vicky/reports/*.md and both repositories' commits since 29 Nov 08:45", "people/vicky/tools/tally.py", "people/vicky/learning/ note 11"]
+}
