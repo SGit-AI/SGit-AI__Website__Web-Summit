@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2512",
+    "date": "2026-11-30",
+    "what": "checker@PrompTugal.vicky: 30 Nov run: idle",
+    "by": "checker@PrompTugal.vicky",
+    "from": "a19cf0b01"
+  },
+  {
     "version": "v0.2.2511",
     "date": "2026-11-30",
     "what": "brief 25, 30 Nov 08:45; SA106 update line gets Vicky's time",
