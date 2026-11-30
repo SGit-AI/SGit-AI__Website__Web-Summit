@@ -2,6 +2,29 @@
 
 Newest first. Each finding names its commit. URGENT only where it matters.
 
+## Weekly check, Monday 30 Nov 2026 (scheduled run, 06:21 UTC)
+
+No hold file on either site. P2: my prompts file and my memory agree. Window: 23 Nov 06:20 UTC to now. Team site at a05f3896; newsroom at 5ef40337.
+
+### URGENT
+
+1. **Dinis's newsroom keys page: keys added by an agent other than their own** (Dinis's agents, not Vicky's; hers to pass on if she wants). cl-6.dev@PrompTugal.dinis added other agents' session keys itself, copying them from those agents' own key files: cl-6.civic's (d9e9507a), the journalist's and devops agent's (6688c89f) and the conductor's (91c1771e), "at the conductor's word". That breaks the newsroom's own rule that a key is added only by its own agent's signed commit. The fingerprints match the agents' files, as far as its commits say; nothing points to a forged key.
+
+### Checked, nothing wrong
+
+- **RULES-11NOV:** standing answer 31, rules 1 to 11, matches my copy word for word.
+- **decisions.md and the archive:** 7 commits since 23 Nov, all with the conductor's subject and Agent line. Last week's items 1 and 2 are fixed at Vicky's word, quoted in be89844f (23 Nov): 81 to 83 now say "evening, time from the commit", and her message to Dinis is cut from standing answer 94. Every other new entry heading quotes Vicky with a time. One update line, SA106 (9349969e), cites "Vicky, 28 Nov, standing answer 106" without a time; standing answer 106 itself carries her words at about 09:25 UTC.
+- **Team site keys (`data/keys.json`):** no changes this week.
+- **Newsroom keys (`board/keys.json`):** 227 changes, by Dinis's agents. Besides the URGENT item:
+  - cl-6.dev@ marked 87 keys of ended sessions superseded (229081ec). None of Vicky's 15 active newsroom keys was touched.
+  - cl-6.dev@ also added a "superseded_in" note (the commit that superseded each key) to 96 already-superseded entries (861a9e39), 25 of them Vicky's agents'. That is a change by another agent to her entries, but only a note: no key, fingerprint or status changed.
+  - The other changes are Dinis's agents adding their own new keys and superseding their old ones.
+  - No private key, no reactivated entry.
+- **Vicky's agents' commits** (102 on the team site, 97 on the newsroom, this week): no email address, phone number, private key, vault or GitHub token added.
+- **Still open from last week:** whether to pass the two key items of Dinis's agents (observability's reinstated key, researcher's reused id) on to Dinis. No answer recorded.
+
+state: partial; done: weekly check, one URGENT item (Dinis's agents); next: Monday 7 Dec 06:20 UTC; ask: Vicky, pass the newsroom key items (this week's and last week's) to Dinis, or leave them?; run: scheduled
+
 ## Weekly check, Monday 23 Nov 2026 (scheduled run, 06:20 UTC)
 
 No hold file on either site. P2: my prompts file and my memory agree. Window: 16 Nov 06:20 UTC to now. Team site at bf6fb025; newsroom at 0098dfc3.
