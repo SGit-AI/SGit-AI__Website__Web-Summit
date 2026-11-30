@@ -14,7 +14,7 @@ people/vicky/decisions.md on the team site):
   body: no "# Title" line; "In short" with 3 to 5 bullets, "The story", "What this does not claim",
     "Where this comes from" (STYLE "Format"); no em-dash (STYLE "Style"); the spelling PrompTugal (newsroom CLAUDE.md)
   sources: each line "- [Publisher, "Title"](url) ..., read D Month YYYY", or "- Tried and not reached: ...", or
-    "- From the curator's map: ..."; never <url> (STYLE; standing answer 9)
+    "- From the curator's map: ...", or "- From the reporter's note: Rn ..." (Vicky, 30 Nov 2026); never <url> (STYLE; standing answer 9)
   images: alt text present; the first image directly under "## The story" with its caption under it (standing
     answer 50); files in drafts/img/ named <story>-<what>-<YYYY-MM-DD>.<ext> (STYLE "Images")
   the AI connection: a "Notes for the reviewer" block with ai_connection, ai_steps (0 to 3) and ai_places
@@ -186,7 +186,7 @@ def lint(path):
             for line in src.split('\n'):
                 if not line.startswith('- '):
                     continue
-                if line.startswith('- Tried and not reached') or line.startswith("- From the curator's map") or line.startswith("- From the analyst's topics"):
+                if line.startswith('- Tried and not reached') or line.startswith("- From the curator's map") or line.startswith("- From the analyst's topics") or line.startswith("- From the reporter's note"):
                     continue
                 if not re.match(r'- \[[^\]]+\]\(https?://', line):
                     errors.append('source line is not a link [Publisher, "Title"](url): ' + line[:70])
