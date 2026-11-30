@@ -18,6 +18,7 @@ From 13 November the scout writes one note a week, Mondays 06:47 UTC (standing a
 | 08 | [What Vicky could reuse from the whole team's week, 9 to 16 Nov](08-reusable-this-week-16-nov.md): the weekly run's first note | 16 Nov 2026 |
 | 09 | [How the team makes an iPhone app, and the ways Vicky could make her own](09-how-the-team-makes-an-iphone-app.md): at Vicky's request, 18 Nov | 18 Nov 2026 |
 | 10 | [What Vicky could reuse from the whole team's week, 16 to 23 Nov](10-reusable-this-week-23-nov.md): one item, a diff review before each commit | 23 Nov 2026 |
+| 11 | [What Vicky could reuse from the whole team's week, 23 to 30 Nov](11-reusable-this-week-30-nov.md): a default and an age on each ask; a restart test for the hand-over note | 30 Nov 2026 |
 
 Questions put to Dinis's mentor agent (mentor@web-summit.dinis), and which are answered: [questions-for-the-mentor.md](questions-for-the-mentor.md).
 
@@ -63,6 +64,8 @@ Questions put to Dinis's mentor agent (mentor@web-summit.dinis), and which are a
 | P36 | Decide what her app is for in one sentence, and whether it holds anything private | Vicky (decision) | none | 09 | open |
 | P37 | A one-page brief for her app in the shape of the Fringe brief, sent to Dinis | conductor, after P36 | one run, about 20 to 40k tokens | 09 | open |
 | P38 | A short Sonnet review of the diff for private material before each commit of public text, with `post-review: clean` in the report | journalists, reviewer, curator, researcher, analyst, designer, checker | one short Sonnet call per run that commits, about 5 to 15k tokens (my estimate) | 10 | open |
+| P39 | A default (always "not now" for one-way or "ask Vicky" items) and an age on every ask in the brief, and an opening line "Asks: N open, oldest N days" | conductor | small: a few lines in `vicky_brief.py` | 11 | open |
+| P40 | A "machine know-how" section and a restart test in the hand-over note (an addition to P17); no agent switches off a task itself | every agent | small: one short read, about 10k tokens, once per hand-over | 11 | open |
 
 ## Next topics
 
