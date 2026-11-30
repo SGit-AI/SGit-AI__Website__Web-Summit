@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2517",
+    "date": "2026-11-30",
+    "what": "reviewer@PrompTugal.vicky: report and ledger, R1 and R2 withdrawn",
+    "by": "reviewer@PrompTugal.vicky",
+    "from": "b0d5f04af"
+  },
+  {
     "version": "v0.2.2516",
     "date": "2026-11-30",
     "what": "reporter@PrompTugal.vicky: applied SA109 (work to vault A only); prompts file and report",
