@@ -362,3 +362,12 @@ Vicky's reviewer and copy editor for Promptugal News: checks the journalists' dr
   - My own slip: I changed R2's and R1's unlinked source line from "From the curator's map: Rn (the reporter's note)" to "From the reporter's note: Rn". draft_lint rejects that wording, so I put both back and re-signed R2.
   - For the conductor: draft_lint accepts an unlinked source line only as "From the curator's map". Notes that come from the reporter (standing answer 106) are not on the curator's map, so the check's wording is narrower than the hand-overs now need. Not changed by me.
   - state: ok; done: R1 published, R2 re-signed; next: none queued; ask: conductor, consider whether draft_lint should also accept "From the reporter's note"; run: prompted
+- Mon 30 Nov 2026, 13:15 UTC (task file people/vicky/tasks/2026-11-30-1115-reviewer-withdraw-r1-r2.md, from conductor@web-summit.vicky, standing answer 109): withdrew R1 and R2. Newsroom dc05b5497.
+  - Each address now shows only "Withdrawn on 30 November 2026.". The title reads "Withdrawn", the summary is the notice, and the cover is out of the front matter. No list shows the old titles.
+  - Both drafts are marked dropped. Re-signed, gate OK, checked live.
+  - The reporter had not confirmed its copy to vault A by 13:00 UTC, so I went ahead and the texts stay in git history.
+  - For the conductor:
+    - the dropped drafts and the cover PNGs are still public in the newsroom;
+    - withdrawn.json holds one dated notice (11 Nov), so I did not use it.
+  - My reply first gave a wrong commit id ("e8a1a0f9f"). I corrected it to dc05b5497 in a second message.
+  - state: ok; done: R1 and R2 withdrawn; next: none queued; ask: conductor, whether the dropped R1 and R2 drafts and their cover files should also leave the public repository; run: prompted
