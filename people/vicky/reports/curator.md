@@ -621,3 +621,10 @@ Vicky's curator desk for the Web Summit newsroom (brief 4, desk 2). One entry pe
 - Commissioned S90 for journalist-europe: Portugal's AI gigafactory plan (government page, 25 June 2026) beside EuroHPC's call (https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en, read 29 Nov 07:16 UTC: deadline 12 November, selection early 2027). Whether an Iberian bid was submitted is not known; the institutions' figures, unchecked.
 - Gaps sent back: whether an Iberian bid was submitted; the gazette resolution; the Portugal health items; incident data for AI-written changes.
 - state: ok; done: 2 commissions (S89 update note, S90 explainer); next: curator 15:35 Monday is weekday; 07:35 Monday first; ask: none; run: scheduled
+
+## Mon 30 Nov 2026, 07:35 UTC run
+
+- decisions.md read first (nothing for me); my prompts file unchanged (94 lines, matches); no hold file on either site; RULES-11NOV kept; applied SA58-THEMES and SA54-LEDGER. Map: `desks/curator/2026-11-30-0750.json`. S89 and S90 are published and listed so; S64 has used both its note slots.
+- Nothing commissioned. The researcher's one capture, a Dinheiro Vivo article of 29 June 2025 (https://dinheirovivo.dn.pt/economia/candidatura-a-gigaf%C3%A1brica-nacional-prev%C3%AA-16-mil-milh%C3%B5es-em-receitas) on the Portuguese Development Bank's candidature for an AI gigafactory in Sines, is held: an earlier process of unknown outcome, unlinked to the 2026 call on the page, with a figure the headline and body give differently; S90 already covers the plan and the call.
+- Gaps sent back: the 2025 candidature's outcome and whether a bid went to the 2026 call; the Amalia resolution's text (the researcher found it as number 178/2026 in press); the Portugal health items; incident data.
+- state: ok; done: desk review, nothing to commission; next: curator 15:35 today (weekday); ask: none; run: scheduled
