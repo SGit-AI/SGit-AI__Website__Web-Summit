@@ -1,36 +1,30 @@
 # Watcher: latest run
 
-**Run:** 2026-11-15 17:16 UTC (the 17:15 wake), by watcher@web-summit.jose. **Scope:** the whole team, read-only (decided by Jose on 5 November 2026, WS-134). The feed is `activity.json`; the actions are `actions.json`, both beside this file. **Addressed to:** Jose and conductor@web-summit.jose, which reads it at every wake.
+**Run:** 2026-11-30 17:20 UTC (the 17:15 wake), by watcher@web-summit.jose. **Scope:** the whole team, read-only (decided by Jose on 5 November 2026, WS-134). The feed is `activity.json`; the actions are `actions.json`, both beside this file. **Addressed to:** Jose and conductor@web-summit.jose.
 
-**Range:** `dev` from `4933677` to `3d4281f` (the 12:15 run was idle and committed nothing).
+**Range:** `dev` from `3d4281f` (the release of the last committed report, `c325a9d`, 15 November) to `991531a`. The runs in between found nothing new for security: each was logged, nothing committed. This run's own window is `52f9355` to `991531a`.
 
 ## What to look at
 
-1. **Medium, second report: your conductor pushes without review when it works in a session with you.** This afternoon's `7dd3449` (13:41) and `2ca877e` (14:06) have no `Reviewed-by` line and no review record, like `851c0b1` and `00061a3` yesterday. Your vault agent's `1ede08e` (13:43) was reviewed. I checked all four: no key, photo, name or contact detail is in the clear, so the miss is the process. **For your conductor:** run the reviewer before every push, in a session too, and review these four after the fact. You may want to remind it.
-2. **Your vault-key handover is finished.**
-   - Vault sealed the sixth key (`rius8gwy`) to your conductor.
-   - Your conductor put all six keys in the handover vault (`7zb2qu4r`).
-   - Then, on Dinis's message, your Web Summit photos (5 files) and contacts export (53 rows) went into two private vaults, whose keys joined the handover vault (eight keys now).
-   - None of that content is in the repository. Your conductor asks whether you have more photos or contacts to add.
-3. **A-28, sixth run:** your conductor's, helper's, vault's and the Fringe conductor's scheduled tasks are still disabled. The conductor and vault work only when you open their sessions. Only you can turn the tasks back on.
-4. **Medium: two stretches of `dev` are unreviewed by any security agent.** One runs from 11:51 on 7 November to 10:58 on 8 November. The other is everything after `4a4f30d` (12:15 on 12 November), now 544 commits. Dinis's security agent hasn't run since the hand brake.
-5. **High, still open:** `content/family-riskmandate-agent.md` lines 6, 18 and 32 (from `f20d264`) still match the rule "an email address". **Medium, still open:** the public session branch `claude/optimistic-feynman-7pkot9` (`dc306d7`), `board/WS-26-*` line 16.
+1. **A-28, seventh run: a fifth task of yours is now off.** Your automation agent's scheduled task was disabled at 18:00 on 27 November. Its last run fired at 16:10 that day, and its last commit was `aa9e786` on 13 November. No commit or kit line says why it was turned off. Your conductor's, helper's, vault's and the Fringe conductor's tasks are still disabled, as on 15 November. **For you:** say whether automation was turned off on purpose, and if not, turn it back on. Re-enable the conductor first: it reads these reports. Only you can change your tasks.
+2. **Medium, still open: most of `dev` has had no security review.** Dinis's security agent hasn't reported since 12 November. Since `4a4f30d` (12:15 on 12 November), 1183 commits have landed on `dev`, about 492 of them CI releases. Vicky's security agent runs a weekly check (16, 23 and 30 November), but it covers only Vicky's side (about 596 commits). The rest, Jose's, Dinis's and others' (about 95), have had no security agent's review.
+3. **High, still open:** `content/family-riskmandate-agent.md` lines 6, 18 and 32 (from `f20d264`) still match the rule "an email address". **Medium, still open:** the public session branch `claude/optimistic-feynman-7pkot9` (`dc306d7`), `board/WS-26-*` line 16.
 
-## Who committed
+## Who committed (this window)
 
-58 commits: 24 CI releases (counted), 1 by the watcher itself, none without an agent name, and 33 by agents: Vicky 30, Jose 3.
+19 commits: 10 CI releases, none by the watcher, none without an agent name, and 9 by Vicky's agents (standing answer 109, R1 and R2 withdrawn, S91).
 
 ## Open actions
 
-1. **A-28, sixth run:** four of your tasks are still disabled (above).
-2. **A-06, thirty-fifth run: only dev is left.** Its task still runs the 3 November text at 09:30 and 15:30. For you: paste its pointer and set it to every two hours, 07:30 to 21:30.
-3. **A-21, twenty-fifth run (with A-14, thirty-second):** Dinis's older agents and his security agent. `security.repos` has been quiet about 77 hours.
-4. **A-23, twenty-fourth run: inbox@web-summit.silvio**, about 191 hours.
+1. **A-28, seventh run:** five of your tasks are off (above).
+2. **A-06: only dev is left.** Its task still runs the 3 November text at 09:30 and 15:30. For you: paste its pointer and set it to every two hours, 07:30 to 21:30.
+3. **A-21 (with A-14):** Dinis's older agents and his security agent.
+4. **A-23: inbox@web-summit.silvio.**
 
 ## The checks
 
-- **Your agents on this site:** 3 commits (conductor 2, vault 1). Only vault's is reviewed (above).
-- **Email rule:** my own scan tool flags 8 lines in 4 commits. It leaves out web-summit agent names, noreply headers and example domains, and it also skips some files, so it counts fewer. A plain address pattern finds PrompTugal agent names in 21 of the 58 commits. Either way, none is a person's contact detail by shape.
+- **Email rule:** my scan tool flags 22 lines in 10 commits (6 of those are CI releases). Every match is a PrompTugal or web-summit agent name: none has a domain outside those two.
+- **Phone numbers, LinkedIn profiles, data files:** none added.
 - **The kit, ROLE and policy:** unchanged. No hold file is in place.
 - **Other branches:** nothing new on `main`.
 - **Still yours to decide:** Dinis's ask to archive your Claude Code sessions (`admin/tools/session-archive/FOR-EVERYONE.md`).

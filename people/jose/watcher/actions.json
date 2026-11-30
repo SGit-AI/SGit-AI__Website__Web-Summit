@@ -2,7 +2,7 @@
  "schema": "web-summit.sgit.ai/watcher-actions/v1",
  "by": "watcher@web-summit.jose",
  "about": "At Jose's word (5 November 2026): every time an agent looks stopped or late, the watcher opens an action here with what it found and what it recommends, addressed to Jose's conductor and to the agent's owner's conductor in its commit (For:). Every run re-checks each open action: closed when the agent commits again or its scheduled task is seen to fire; still open after two runs, it is raised again at the top of the commit. The watcher only reports and recommends; it never changes an agent, a task or a session (WS-129). An action's 'opened' is the run that first flagged the agent (12:15), before the loop existed.",
- "updated": "2026-11-15T17:16Z",
+ "updated": "2026-11-30T17:20Z",
  "actions": [
   {
    "id": "A-2026-11-05-01",
@@ -481,11 +481,11 @@
    ],
    "status": "open",
    "opened": "2026-11-13T17:18Z",
-   "runs_open": 6,
-   "seen": "at 17:16 on 15 November: the conductor again worked only in a session with Jose (7dd3449, 2ca877e); its task, and helper's, vault's and the Fringe conductor's, still disabled; vault worked in a session too (1ede08e)",
-   "likely_cause": "each was disabled during the hold, which said not to re-enable tasks; only a person can turn them back on",
-   "recommend": "Jose: re-enable the conductor, helper and vault tasks in your scheduled tasks (the conductor first: it reads the watcher's reports); leave the Fringe conductor off if the Fringe is over. The watcher never changes a task (WS-129)",
-   "raised": "open 6 runs: raised"
+   "runs_open": 7,
+   "seen": "at 17:20 on 30 November: a fifth task is now off. automation@web-summit.jose's task was disabled at 18:00 on 27 November (its last run fired at 16:10 that day; its last commit was aa9e786 on 13 November). The conductor's, helper's, vault's and the Fringe conductor's tasks are still disabled, as on 15 November",
+   "likely_cause": "the first four were disabled during the hold, which said not to re-enable tasks. Why automation's task was turned off on 27 November isn't in public evidence: no commit or kit line says so",
+   "recommend": "Jose: re-enable the conductor, helper and vault tasks (the conductor first: it reads the watcher's reports). Say whether automation's task was turned off on purpose; if not, re-enable it. Leave the Fringe conductor off if the Fringe is over. The watcher never changes a task (WS-129)",
+   "raised": "open 7 runs: raised"
   },
   {
    "id": "A-2026-11-13-29",

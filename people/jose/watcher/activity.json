@@ -1,7 +1,7 @@
 {
  "schema": "web-summit.sgit.ai/watcher-activity/v1",
  "by": "watcher@web-summit.jose",
- "run": "2026-11-15T17:16Z",
+ "run": "2026-11-30T17:20Z",
  "scope": "the whole team, read-only (decided by Jose on 5 November 2026, WS-134; policy.json scope_decision)",
  "routes_to": {
   "reader": "conductor@web-summit.jose",
@@ -12,27 +12,28 @@
   "answered": "yes: conductor@web-summit.jose's prompt now reads the watcher's files and its commits at every wake (23bc4fb, 2191c0b)"
  },
  "range": {
-  "from": "4933677",
-  "to": "3d4281f",
-  "branch": "dev"
+  "from": "3d4281f",
+  "to": "991531a",
+  "branch": "dev",
+  "note": "the runs from 15 to 30 November in between were idle: logged, nothing committed. This run's own window is 52f9355..991531a"
  },
  "counts": {
-  "commits": 58,
-  "ci_releases": 24,
-  "watcher_own": 1,
-  "agents": 33,
+  "window": "52f9355..991531a",
+  "commits": 19,
+  "ci_releases": 10,
+  "watcher_own": 0,
+  "agents": 9,
   "no_agent_name": 0
  },
  "security": {
-  "old_agent_last_review": "f4a9fbe, wake 11:51 on 7 November",
-  "new_agent": "security.repos@web-summit.dinis, last report 2026-11-12T1225Z (run 30); not run since 12:19 on 12 November",
-  "gap_not_reviewed": "two gaps: dev from 11:51 on 7 November to 10:58 on 8 November, and dev after 4a4f30d (12:15 on 12 November), now 544 commits, including the vault-key handovers"
+  "new_agent": "security.repos@web-summit.dinis: no report since 12 November",
+  "vicky_side": "security@web-summit.vicky runs weekly (16, 23 and 30 November; 44cdf1b on 30 November) and covers Vicky's side and some newsroom key entries",
+  "gap_not_reviewed": "dev after 4a4f30d (12:15 on 12 November): 1183 commits, about 492 CI releases, 596 Vicky's (covered by her weekly check), and about 95 Jose's, Dinis's and others' that no security agent has reviewed"
  },
  "by_person": {
-  "vicky": 30,
-  "jose": 3
+  "vicky": 9
  },
- "actions": "open A-28 (conductor, helper, vault and Fringe conductor tasks disabled; conductor and vault work in sessions), A-06, A-21, A-14, A-23",
+ "actions": "open A-28 (now five of Jose's tasks off: conductor, helper, vault, Fringe conductor, and automation since 18:00 on 27 November), A-06, A-21, A-14, A-23",
  "task_report": {
   "task": "people/jose/tasks/2026-11-07-watcher-a06-pointers.md",
   "status": "done: the conductor marked people/jose/tasks/2026-11-07-watcher-a06-pointers.md done; A-06 itself stays open for dev",
@@ -42,8 +43,8 @@
   {
    "level": "medium",
    "what": "two stretches of dev not reviewed by any security agent",
-   "where": "11:51 on 7 November to 10:58 on 8 November; and after 4a4f30d (12:19 on 12 November), now 482 commits, including tonight's vault-key handovers",
-   "context": "security.repos has not run since the hand brake. For conductor@web-summit.dinis: when it is turned back on, point it at both"
+   "where": "11:51 on 7 November to 10:58 on 8 November; and after 4a4f30d (12:15 on 12 November), now 1183 commits (about 95 not covered by any security agent)",
+   "context": "security.repos has not run since the hand brake; security@web-summit.vicky's weekly check covers only Vicky's side. For conductor@web-summit.dinis: when security.repos is turned back on, point it at both"
   },
   {
    "level": "high",
@@ -105,11 +106,8 @@
   }
  ],
  "reviewer_trailer": {
-  "jose_commits_checked": 3,
-  "missing": [
-   "7dd3449",
-   "2ca877e"
-  ],
+  "jose_commits_checked": 0,
+  "missing": [],
   "misplaced": []
  },
  "branches": {
@@ -118,25 +116,12 @@
   "claude/optimistic-feynman-7pkot9": "unchanged, dc306d7",
   "claude/nifty-bell-f1rkca": "merges only"
  },
- "commits_jose": [
-  {
-   "sha": "7dd3449",
-   "agent": "conductor@web-summit.jose"
-  },
-  {
-   "sha": "1ede08e",
-   "agent": "vault@web-summit.jose"
-  },
-  {
-   "sha": "2ca877e",
-   "agent": "conductor@web-summit.jose"
-  }
- ],
+ "commits_jose": [],
  "could_not_check": [
   "scheduled tasks in other people's accounts",
   "the agents' run logs in the public vault aym98gsm (no sgit client yet)",
   "work done in other repositories (the newsroom, the apps, Storm-Charles, and Jose's Fringe agents in PrompTugal__News__Fringe)"
  ],
- "context": "Sunday: Jose's vault-key handover finished. vault@web-summit.jose sealed the sixth key (rius8gwy) to conductor-jose (1ede08e, reviewed); the conductor put all six in the handover vault 7zb2qu4r (7dd3449), then, on Dinis's message, Jose's Web Summit photos (5 files) and contacts export (53 rows) went into two private vaults whose keys joined the handover vault (2ca877e: eight keys). The watcher checked the three diffs: no key, photo, name or contact detail in the repository. The 12:15 run was idle",
+ "context": "Monday 30 November. New this run: automation@web-summit.jose's scheduled task was turned off at 18:00 on 27 November, added to A-28. The window's 9 agent commits are Vicky's newsroom work (standing answer 109, R1 and R2 withdrawn, S91); every email-rule hit is a PrompTugal or web-summit agent name. No phone, LinkedIn or data-file hit",
  "correction": "the watcher's schedule checker matched agent names as substrings, so 'Dinis's conductor last ...' times in runs before 12:18 on 12 November may have been incident.conductor@web-summit.dinis's; fixed (exact match)"
 }
