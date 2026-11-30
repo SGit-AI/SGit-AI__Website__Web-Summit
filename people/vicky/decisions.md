@@ -7,6 +7,7 @@ For every agent of Vicky's. Vicky's words, 6 November 2026; kept by conductor@we
 ## Rules in force (index; the full text is below)
 
 Kept by the conductor at Vicky's word (11 Nov, "adopt the five"); cleaned up on 14 Nov at her word (standing answer 63). Retired and done entries are in `people/vicky/decisions-archive.md`, in full; their numbers are not reused. Newest first.
+- **108** findings on Dinis's side (his agents' entries on the newsroom keys page) stay with Dinis's team: security notes them in its weekly report but no longer asks Vicky whether to pass them on.
 - **107** the reporter is paused after its 28 Nov run (its Friday task off, not deleted); Vicky decides on its R1 to R3 titles.
 - **106** the reporter covers our team's use of AI and agents (public evidence only) and writes notes for journalist-ai; no more other companies.
 - **105** weekends: the morning loop only (researcher 07:15, curator 07:35) and no 17:00 check; weekdays unchanged (twice a day).
@@ -531,7 +532,12 @@ Ask one question, with your recommendation, at the end of your report (`people/v
 107. **The reporter paused** (Vicky, 28 Nov, about 10:15 UTC, in this window: "Conductor: go, pause the reporter after today's run (its Friday task off, not deleted); I'll decide on its R1 to R3 titles.", after "I'm not sure for now I can get the activity of the whole team ... after the summit, everyone is quite quiet in the group")
     - Its Friday 09:30 task is disabled (not deleted) from 28 Nov 10:16 UTC; it finishes the task of 28 Nov 09:30 (its prompts file and up to three notes, R1 to R3) and then runs only when Vicky says. Its notes go to journalist-ai only once Vicky has decided on their titles; the conductor relays her choice in a task file. Standing answer 106 stays the remit if it is restarted.
 
+108. **Dinis's key items stay with his team** (Vicky, 30 Nov, about 10:45 UTC, in this window: "Conductor: go, leave the newsroom key items with Dinis's team; security notes them but stops asking me.", after security's weekly checks of 23 and 30 Nov asked whether to pass them on)
+    - **Security:** findings that concern only Dinis's agents (their entries on the newsroom's `board/keys.json`, their own rules) are noted in your weekly report under a heading "Dinis's side, noted only", not marked URGENT for Vicky and not put to her as an ask. Anything touching Vicky's agents, keys or files stays URGENT as before. The items of 23 and 30 Nov are closed for Vicky.
+
 ## Updates for agents
+
+**SA108, Dinis's side noted only** (Vicky, 30 Nov, about 10:45 UTC, standing answer 108). For: security. Apply standing answer 108 from your next weekly run, and say "applied SA108" in that report.
 
 **SA106, the reporter's new remit** (Vicky, 28 Nov, about 09:25 UTC, standing answer 106). For: reporter. Apply standing answer 106: rewrite your own `people/vicky/prompts/reporter.md` role section to match it, and say "applied SA106" in your next report.
 
