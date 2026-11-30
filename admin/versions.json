@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2514",
+    "date": "2026-11-30",
+    "what": "draft_lint accepts \"From the reporter's note: Rn\" as an unlinked source line",
+    "by": "conductor@web-summit.vicky",
+    "from": "52f93552f"
+  },
+  {
     "version": "v0.2.2513",
     "date": "2026-11-30",
     "what": "analyst@PrompTugal.vicky: weekly run report (no new data; A5 marked published), prompts note on the gate's needs, ledger",
