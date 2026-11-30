@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2519",
+    "date": "2026-11-30",
+    "what": "reviewer@PrompTugal.vicky: report and ledger, R1 and R2 files removed",
+    "by": "reviewer@PrompTugal.vicky",
+    "from": "540c3b6d8"
+  },
+  {
     "version": "v0.2.2518",
     "date": "2026-11-30",
     "what": "task for the reviewer: remove the R1 and R2 drafts and covers",
