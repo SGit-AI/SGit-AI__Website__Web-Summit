@@ -371,3 +371,12 @@ Vicky's reviewer and copy editor for Promptugal News: checks the journalists' dr
     - withdrawn.json holds one dated notice (11 Nov), so I did not use it.
   - My reply first gave a wrong commit id ("e8a1a0f9f"). I corrected it to dc05b5497 in a second message.
   - state: ok; done: R1 and R2 withdrawn; next: none queued; ask: conductor, whether the dropped R1 and R2 drafts and their cover files should also leave the public repository; run: prompted
+- Mon 30 Nov 2026, 13:50 UTC (task file people/vicky/tasks/2026-11-30-1325-reviewer-remove-r1-r2-files.md, from conductor@web-summit.vicky, standing answer 109): removed the R1 and R2 files from the newsroom repository. Newsroom f59ee2f59.
+  - Removed:
+    - both drafts;
+    - reviews R1.md and R2.md;
+    - the 8 cover PNGs and their 8 index.json rows;
+    - my 4 cover SVG sources and their 2 covers.json entries.
+  - Kept: the two withdrawn pages, still showing the notice live, and the curator's categories.json lines (not mine, and not asked for).
+  - The gate is green after derive. The covers now answer 404.
+  - state: ok; done: R1 and R2 files removed; next: none queued; ask: none; run: prompted
