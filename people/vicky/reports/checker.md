@@ -58,3 +58,4 @@ Vicky's checker for PrompTugal.news: fact-checks what the @PrompTugal.dinis agen
   state: ok; done: 8 articles, 8 findings fixed, 1 findings file; next: anything new outside Vicky's desks at the next 10:00 run; ask: the Loulé piece still names where three of our teammates live, unchanged since 16 November; I recommend you raise it with Dinis; run: scheduled
 - Sat 28 Nov 2026, about 10:10 UTC (scheduled run): state: idle
 - Sun 29 Nov 2026, about 10:10 UTC (scheduled run): state: idle
+- Mon 30 Nov 2026, about 10:10 UTC (scheduled run): state: idle
