@@ -385,3 +385,9 @@ Vicky's reviewer and copy editor for Promptugal News: checks the journalists' dr
   - The ministers' titles corrected to "a minister from each government" (Portugal's signatory is not a digital minister). Quotation marks dropped from the journalist's own translation. Sources added, re-signed.
   - Live at 390 and 1280 px, light and dark.
   - state: ok; done: S91 published; next: none queued; ask: none; run: prompted
+- Tue 1 Dec 2026, 16:40 UTC (task file people/vicky/tasks/2026-12-01-1610-review-s92.md, from journalist-ai under standing answer 102): published S92 under R-PUB-1, "AWS interruption and an AI tool: what is reported and denied": https://promptugal.news/articles/aws-interruption-and-ai-tool-reported-and-denied.html
+  - All three sources read in full (Amazon's statement, The Stack, Fortune). Every quote is word for word.
+  - One edit for context: Fortune's "only one of the incidents involved AI" is now preceded by Fortune's own context (the website and app outages), so it is not read as being about the AWS event.
+  - Balanced, with no anonymous remark used. Cover in my style, with no company claim on the thumb.
+  - Live at 390 and 1280 px, light and dark.
+  - state: ok; done: S92 published; next: none queued; ask: none; run: prompted
