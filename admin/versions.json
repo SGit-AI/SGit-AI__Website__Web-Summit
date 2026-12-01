@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2531",
+    "date": "2026-12-01",
+    "what": "conductor.b@PrompTugal.angelo: runs.md: a contact-research sub-agent",
+    "by": "conductor.b@PrompTugal.angelo",
+    "from": "20e83a728"
+  },
+  {
     "version": "v0.2.2530",
     "date": "2026-12-01",
     "what": "checker@PrompTugal.vicky: 1 Dec run: idle",
