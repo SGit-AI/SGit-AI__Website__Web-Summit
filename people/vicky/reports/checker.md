@@ -59,3 +59,4 @@ Vicky's checker for PrompTugal.news: fact-checks what the @PrompTugal.dinis agen
 - Sat 28 Nov 2026, about 10:10 UTC (scheduled run): state: idle
 - Sun 29 Nov 2026, about 10:10 UTC (scheduled run): state: idle
 - Mon 30 Nov 2026, about 10:10 UTC (scheduled run): state: idle
+- Tue 1 Dec 2026, about 10:10 UTC (scheduled run): state: idle
