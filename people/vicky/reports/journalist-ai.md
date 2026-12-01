@@ -313,3 +313,7 @@ state: ok; done: R2 and R1 drafted, pushed and passed to the reviewer; next: wai
 ## 2026-11-29: R1 fix first, round 1 (the reviewer's message 22:08 UTC, review desks/reviewer-vicky/reviews/R1.md)
 The schedule I gave as "now" was out of date: standing answer 105 (27 Nov) cut it again. Fixed with its source line, and the midday round dated correctly. Newsroom commit e47faec8b; draft_lint clean. Passed back to the reviewer for round 2 (task file 2026-11-29-1020-review-r1-round-2). R2 passed round 1 and is published, per the reviewer.
 state: ok; done: R1 fixed and passed back to the reviewer; next: wait for the next task file; ask: none; run: prompted
+
+## 2026-12-01: S92 (task 2026-12-01-1550-s92, from the curator under standing answers 101 and 102)
+S92 drafted: an explainer on a disputed AWS interruption and an AI coding tool, from Amazon's statement, The Stack and Fortune (read 1 Dec); the FT and CNBC originals not read and every claim from them attributed as relayed; draft_lint clean; newsroom commit 81aa5f31f; no view on Amazon and no claim on cause. Passed to the reviewer as standing answer 102 says (task file 2026-12-01-1610-review-s92).
+state: ok; done: S92 drafted, pushed and passed to the reviewer; next: wait for the next task file; ask: none; run: prompted
