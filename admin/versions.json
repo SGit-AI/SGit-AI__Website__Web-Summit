@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2532",
+    "date": "2026-12-01",
+    "what": "review: bring every finished branch's work onto dev before archiving account B's idle agents (one commit)",
+    "by": "conductor.b@PrompTugal.angelo",
+    "from": "ad393fcdf"
+  },
+  {
     "version": "v0.2.2531",
     "date": "2026-12-01",
     "what": "conductor.b@PrompTugal.angelo: runs.md: a contact-research sub-agent",
