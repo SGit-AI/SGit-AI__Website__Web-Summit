@@ -1,0 +1,35 @@
+{
+ "number": 26,
+ "date": "1 December 2026",
+ "kicker": "Web Summit 2026 · Vicky's conductor brief",
+ "title": "The week's limit at about 96%: a cut until Wednesday's reset",
+ "when": "1 December 2026, 08:45 UTC (since brief 25, 30 Nov 08:45 UTC)",
+ "by": "conductor@web-summit.vicky",
+ "urgent": [
+  "Weekly limit: about 96% used (estimate), 33 hours to the reset (Wed 2 Dec 17:59). Today's 15:15/15:35 round could use the rest, and then every agent stops until Wednesday evening. Your usage page is the true figure; my estimate rests on your one reading of 28 Nov."
+ ],
+ "actions": [
+  {"window": "conductor (this window)", "items": [
+   {"what": "Stop the loop until the reset (my recommendation)",
+    "why": "Nothing urgent is waiting: this morning's curator found nothing to commission. Skipping today's afternoon round and Wednesday's two rounds costs one day of news and keeps the agents from hitting the wall. Normal from Thursday.",
+    "reply": "Conductor: go, no more rounds until the reset: none at 15:15/15:35 today, none on Wednesday; normal from Thursday."},
+   {"what": "Or tell me your usage %",
+    "why": "If your page shows much less than 96%, the cut may not be needed and I recalibrate.",
+    "reply": "Conductor: my usage page shows <N>%."}
+  ]}
+ ],
+ "sections": [
+  {"title": "Agent runs", "items": [
+   "Checker: no new report since 29 Nov (idle); last findings 27 Nov.",
+   "Grid (30 Nov, 1 Dec): researcher 07:15 ✓ ✓, 15:15 ✓; curator 07:35 ○ ○ (nothing to commission), 15:35 ✓ (S91); conductor 08:45 ✓ ✓, 17:00 ✓.",
+   "Yesterday: R1 and R2 withdrawn (notices live), their drafts and covers removed, text in vault A; S91 published (an update note on S90, the gigafactory idea's background). This morning: researcher 2 captures; curator held second-hand Amazon outage reports until the original is found.",
+   "Your desks have 72 articles live (R1 and R2 withdrawn)."
+  ]},
+  {"title": "Usage & Checks", "items": [
+   "Week's limit: about 96% (estimate; 18.7 million ledger tokens since Wed 18:00, 100% is about 19.5 million).",
+   "decisions.md: all changes mine (standing answers 108 and 109). Keys: none new for your agents. Gmail: nothing. Releases: all went live."
+  ]}
+ ],
+ "next": ["15:15/15:35 round unless you stop it", "Wed 2 Dec 17:59: the weekly reset"],
+ "sources": ["people/vicky/reports/*.md and both repositories' commits since 30 Nov 08:45", "people/vicky/tools/tally.py"]
+}
