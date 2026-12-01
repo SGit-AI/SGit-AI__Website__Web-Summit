@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2533",
+    "date": "2026-12-01",
+    "what": "conductor.b@PrompTugal.angelo: runs.md: six idle sessions archived, six routines deleted, costs recorded",
+    "by": "conductor.b@PrompTugal.angelo",
+    "from": "f78bfc1a7"
+  },
+  {
     "version": "v0.2.2532",
     "date": "2026-12-01",
     "what": "review: bring every finished branch's work onto dev before archiving account B's idle agents (one commit)",
