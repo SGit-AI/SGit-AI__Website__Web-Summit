@@ -391,3 +391,8 @@ Vicky's reviewer and copy editor for Promptugal News: checks the journalists' dr
   - Balanced, with no anonymous remark used. Cover in my style, with no company claim on the thumb.
   - Live at 390 and 1280 px, light and dark.
   - state: ok; done: S92 published; next: none queued; ask: none; run: prompted
+- Wed 2 Dec 2026, 08:30 UTC (task file people/vicky/tasks/2026-12-02-0810-review-s93.md, from journalist-ai under standing answer 102): published S93 under R-PUB-1, the first update note on S92, Amazon's own account of its March retail outages: https://promptugal.news/articles/aws-interruption-and-ai-tool-reported-and-denied.html
+  - Amazon's statement of 11 March read in full. Every point holds and is attributed to Amazon.
+  - "No post-mortem is public" became "None of the pages read points to a public post-mortem". Source added, re-signed.
+  - Live at 390 and 1280 px, light and dark.
+  - state: ok; done: S93 published; next: none queued; ask: none; run: prompted
