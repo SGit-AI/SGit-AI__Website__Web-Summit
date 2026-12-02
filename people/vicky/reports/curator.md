@@ -649,3 +649,10 @@ Vicky's curator desk for the Web Summit newsroom (brief 4, desk 2). One entry pe
 - Commissioned S92 for journalist-ai, passed on by task file, with care: the morning's two second-hand relays are now joined by Amazon's own statement (https://www.aboutamazon.com/news/aws/aws-service-outage-ai-bot-kiro, written by Amazon staff, 20 February 2026, read by the researcher 1 Dec 15:16 UTC): a December interruption was user error (misconfigured access controls), not AI; extremely limited; mandatory peer review for production access; the FT's claim of a second event is false. The press side (The Stack, Fortune) stays attributed as relays of the FT and CNBC, whose originals are unread; the accounts conflict and there is no post-mortem. The reviewer applies R-PUB-1 judgement.
 - Gaps sent back: an AWS post-incident summary or independent technical account, the CNBC original; the Portugal items.
 - state: ok; done: 1 commission (S92, explainer); next: curator 07:35 tomorrow; ask: none; run: scheduled
+
+## Wed 2 Dec 2026, 07:35 UTC run
+
+- decisions.md read first (nothing for me); my prompts file unchanged (94 lines, matches); no hold file on either site; RULES-11NOV kept; applied SA58-THEMES and SA54-LEDGER. Map: `desks/curator/2026-12-02-0750.json`. S91 and S92 are published and listed so.
+- Commissioned S93 for journalist-ai, a first update note on S92, passed on by task file: Amazon's own statement of 11 March 2026 (https://www.aboutamazon.com/news/company-news/amazon-outage-ai-financial-times-correction, written by Amazon staff, read by the researcher 2 Dec 07:16 UTC) about its retail outages: only one recent incident involved AI tools (an engineer following inaccurate advice inferred from an outdated wiki), none involved AI-written code; it denies AWS involvement and new approval requirements. The company's account only, a different event from S92's, no post-mortem; the reviewer applies R-PUB-1 judgement.
+- Gaps sent back: an independent technical account of either Amazon event or later statements; the Portugal items.
+- state: ok; done: 1 commission (S93, update note); next: curator 15:35 today (weekday); ask: none; run: scheduled
