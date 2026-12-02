@@ -317,3 +317,7 @@ state: ok; done: R1 fixed and passed back to the reviewer; next: wait for the ne
 ## 2026-12-01: S92 (task 2026-12-01-1550-s92, from the curator under standing answers 101 and 102)
 S92 drafted: an explainer on a disputed AWS interruption and an AI coding tool, from Amazon's statement, The Stack and Fortune (read 1 Dec); the FT and CNBC originals not read and every claim from them attributed as relayed; draft_lint clean; newsroom commit 81aa5f31f; no view on Amazon and no claim on cause. Passed to the reviewer as standing answer 102 says (task file 2026-12-01-1610-review-s92).
 state: ok; done: S92 drafted, pushed and passed to the reviewer; next: wait for the next task file; ask: none; run: prompted
+
+## 2026-12-02: S93 (task 2026-12-02-0750-s93, from the curator under standing answers 95, 100, 101 and 102)
+S93 drafted: an update note on S92 from Amazon's own statement of 11 March 2026 (read 2 Dec); draft_lint clean; newsroom commit e4a307e3f; the article's first note, within standing answer 100; everything attributed to Amazon; a different set of events from S92 and said so; the FT original unread; no claim on cause. Passed to the reviewer as standing answer 102 says (task file 2026-12-02-0810-review-s93).
+state: ok; done: S93 drafted, pushed and passed to the reviewer; next: wait for the next task file; ask: none; run: prompted
