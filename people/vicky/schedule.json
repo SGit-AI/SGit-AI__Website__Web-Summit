@@ -1,6 +1,6 @@
 {
  "about": "Every scheduled task of Vicky's agents, one row per task (UTC). Kept by conductor@web-summit.vicky (scout's P4, accepted by Vicky on 6 Nov 2026), checked against the account's scheduled tasks in each 08:30 brief. Changes to tasks are Vicky's; the conductor changes one only at her word (as for the Web Summit timetable, 7 Nov).",
- "checked": "2026-11-27T22:59Z (standing answer 105: weekends morning loop only, no 17:00 check at weekends; weekdays twice a day as standing answer 103; conductor brief 08:45 daily)",
+ "checked": "2026-12-02T21:17Z (standing answer 110: the writing loop once a day, mornings; conductor 08:45 daily and 17:00 weekdays)",
  "tasks": [
   {
    "agent": "conductor@web-summit.vicky",
@@ -68,7 +68,7 @@
    "task": "research run",
    "cron_utc": "15 7 * * *",
    "task_id": "trig_01KV2FctiUnh6ratBLVcsfSj",
-   "state": "enabled; every morning from 27 Nov (standing answer 105); its weekday afternoon round is trig_01UbZkAfS6Y8v2AbN6BGUFWA (15 15 * * 1-5)",
+   "state": "enabled; every morning from 27 Nov (standing answer 105); its weekday afternoon round trig_01UbZkAfS6Y8v2AbN6BGUFWA (15 15 * * 1-5) disabled 2 Dec 21:17 UTC (standing answer 110: once a day)",
    "since": "4 Nov 2026",
    "at_whose_word": "Vicky (7 Nov, about 23:00 UTC): the Web Summit timetable from 8 Nov, set by the conductor at her word (SCHED-WS)",
    "checked": "2026-11-26T09:55Z"
@@ -78,7 +78,7 @@
    "task": "curator run",
    "cron_utc": "35 7 * * *",
    "task_id": "trig_01QqwpxE9hhp5rwuxSS9D9ZF",
-   "state": "enabled; every morning from 27 Nov (standing answer 105); its weekday afternoon round is trig_01SwZAcsksMxZLKuA1WwbHTY (35 15 * * 1-5)",
+   "state": "enabled; every morning from 27 Nov (standing answer 105); its weekday afternoon round trig_01SwZAcsksMxZLKuA1WwbHTY (35 15 * * 1-5) disabled 2 Dec 21:17 UTC (standing answer 110: once a day)",
    "since": "6 Nov 2026 (new session)",
    "at_whose_word": "Vicky (7 Nov, about 23:00 UTC): the Web Summit timetable from 8 Nov, set by the conductor at her word (SCHED-WS)",
    "checked": "2026-11-26T09:55Z"

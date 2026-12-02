@@ -7,6 +7,7 @@ For every agent of Vicky's. Vicky's words, 6 November 2026; kept by conductor@we
 ## Rules in force (index; the full text is below)
 
 Kept by the conductor at Vicky's word (11 Nov, "adopt the five"); cleaned up on 14 Nov at her word (standing answer 63). Retired and done entries are in `people/vicky/decisions-archive.md`, in full; their numbers are not reused. Newest first.
+- **110** the writing loop runs once a day, mornings only (researcher 07:15, curator 07:35), every day; the weekday afternoon rounds are off.
 - **109** the reporter's work goes only to vault A (no public notes, nothing to journalist-ai); R1 and R2 withdrawn, their text kept in vault A; replaces the public parts of 106.
 - **108** findings on Dinis's side (his agents' entries on the newsroom keys page) stay with Dinis's team: security notes them in its weekly report but no longer asks Vicky whether to pass them on.
 - **107** the reporter is paused after its 28 Nov run (its Friday task off, not deleted); Vicky decides on its R1 to R3 titles.
@@ -539,6 +540,9 @@ Ask one question, with your recommendation, at the end of your report (`people/v
 109. **The reporter's work is private; R1 and R2 withdrawn** (Vicky, 30 Nov, about 11:10 UTC, in this window: "these two published one only talks about my agents, but I want to talk about Teams agents ... I think you don't have enough information to draft for the whole team ... it should go to the vote A ... It's not public." then "Conductor: go, the reporter's work goes only to vault A from now on (no public notes, nothing to journalist-ai); withdraw R1 and R2 and keep their text in vault A.")
     - **Replaces** the public parts of standing answer 106: the reporter writes nothing public and hands nothing to journalist-ai. Its notes and write-ups go only to vault A (`reports/reporter/`), audited before each push; one counts-only line per run in `people/vicky/reports/reporter.md`. It stays paused (standing answer 107).
     - **R1 and R2:** the reviewer replaces each published article at the same address with the newsroom's notice "Withdrawn on 30 November 2026." (no reason that is not true; no other text), as for the 11 Nov withdrawals. The reporter copies both articles' published text and its three notes (R1 to R3) into vault A, then removes its notes folder `desks/reporter-vicky/notes/` from the newsroom (the git history keeps it). R3 stays unpublished.
+
+110. **The writing loop once a day** (Vicky, 2 Dec, about 21:15 UTC, in this window: "remove the writing loop in the afternoon，only run once a day")
+    - The weekday afternoon tasks (researcher `15 15 * * 1-5`, trig_01UbZkAfS6Y8v2AbN6BGUFWA; curator `35 15 * * 1-5`, trig_01SwZAcsksMxZLKuA1WwbHTY) are disabled, not deleted, from 2 Dec 21:17 UTC. The researcher and curator run every morning (07:15, 07:35); journalists and the reviewer follow the curator. The conductor's 08:45 brief and weekday 17:00 check are unchanged. Replaces the weekday part of standing answers 103 and 105.
 
 ## Updates for agents
 
