@@ -1,0 +1,31 @@
+{
+ "number": 27,
+ "date": "2 December 2026",
+ "kicker": "Web Summit 2026 · Vicky's conductor brief",
+ "title": "The loop kept running; the weekly limit resets at 17:59 today",
+ "when": "2 December 2026, 08:45 UTC (since brief 26, 1 Dec 08:45 UTC)",
+ "by": "conductor@web-summit.vicky",
+ "urgent": [
+  "None. My usage estimate was too high: my count passed what I thought was 100%, but no agent stopped. The limit resets today at 17:59, and I have raised my working figure for next week."
+ ],
+ "actions": [
+  {"window": "conductor (this window)", "items": [
+   {"what": "Your usage % before the reset (optional)",
+    "why": "One reading today, before 17:59, would fix my calibration for next week, so the 70% warning comes at the right time.",
+    "reply": "Conductor: my usage page shows <N>%."}
+  ]}
+ ],
+ "sections": [
+  {"title": "Agent runs", "items": [
+   "Checker: 1 Dec 10:09, idle (nothing new outside your desks); last findings 27 Nov.",
+   "Grid (1 Dec, 2 Dec): researcher 07:15 ✓ ✓, 15:15 ✓; curator 07:35 ○ ✓, 15:35 ✓; conductor 08:45 ✓ ✓, 17:00 ✓. All on schedule, none stopped by the limit.",
+   "Published: S92 \"AWS interruption and an AI tool: what is reported and denied\" (1 Dec, 16:02; from Amazon's own statement and the press) and S93, an update note on it with Amazon's account of its March outages (today, 08:00). Your desks have 73 articles live."
+  ]},
+  {"title": "Usage & Checks", "items": [
+   "Week's ledger: 23.2 million tokens since Wed 25 Nov 18:00, with no stop, so 100% is above 23 million. Working figure for next week: 25 million (uncertain until your next reading). Reset today 17:59.",
+   "decisions.md: no changes since the last brief. Keys: none new for your agents. Gmail: nothing. Releases: all went live."
+  ]}
+ ],
+ "next": ["15:15/15:35 round", "17:00 afternoon check", "17:59 the weekly reset"],
+ "sources": ["people/vicky/reports/*.md and both repositories' commits since 1 Dec 08:45", "people/vicky/tools/tally.py"]
+}
