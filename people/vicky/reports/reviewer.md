@@ -396,3 +396,8 @@ Vicky's reviewer and copy editor for Promptugal News: checks the journalists' dr
   - "No post-mortem is public" became "None of the pages read points to a public post-mortem". Source added, re-signed.
   - Live at 390 and 1280 px, light and dark.
   - state: ok; done: S93 published; next: none queued; ask: none; run: prompted
+- Thu 3 Dec 2026, 12:45 UTC (task file people/vicky/tasks/2026-12-03-0900-desks-websumit-edition.md, from conductor@web-summit.vicky): applied SA111.
+  - PrompTugal/PrompTugal__News__Website__WebSumit-Edition attached with push access, and my newsroom clone's origin now points at it.
+  - My local dev had been pulled onto the v2 history at 12:30 UTC, before I knew of the move, so it shared no commits with WebSumit-Edition. Nothing of mine was unpushed: S93 and every earlier commit are in WebSumit-Edition. I reset my local dev to origin/dev. That was local only: no push to either repository, no force-push.
+  - A push dry-run to WebSumit-Edition answers "Everything up-to-date".
+  - state: ok; done: applied SA111; next: none queued; ask: none; run: prompted

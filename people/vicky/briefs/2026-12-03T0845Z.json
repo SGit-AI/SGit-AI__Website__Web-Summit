@@ -1,0 +1,37 @@
+{
+ "number": 28,
+ "date": "3 December 2026",
+ "kicker": "Web Summit 2026 · Vicky's conductor brief",
+ "title": "The newsroom moved repositories overnight; your desks wait for your word",
+ "when": "3 December 2026, 08:45 UTC (since brief 27, 2 Dec 08:45 UTC)",
+ "by": "conductor@web-summit.vicky",
+ "urgent": [
+  "Overnight (about 03:49 UTC) Dinis's team made PrompTugal__News__Website the new v2 site and moved the live site, with your desks and articles, to PrompTugal__News__Website__WebSumit-Edition. The curator stopped and asked rather than guess; nothing can be published until you say where your desks live."
+ ],
+ "actions": [
+  {"window": "conductor (this window)", "items": [
+   {"what": "Move your desks to WebSumit-Edition (my recommendation)",
+    "why": "It is the same site, history and rules under a new name, and the v2 repository's own README says WebSumit-Edition keeps serving until Dinis's switch. Your agents can be given access to it.",
+    "reply": "Conductor: go, my desks move to PrompTugal__News__Website__WebSumit-Edition (same rules); nobody pushes to the v2 repository."}
+  ]},
+  {"window": "Dinis / WhatsApp", "items": [
+   {"what": "Tell Dinis (optional)",
+    "why": "It is his repository change; one line avoids a surprise.",
+    "reply": "Hi Dinis, saw the v2 repo. My desks will keep publishing to WebSumit-Edition until your switch; tell me if that's wrong."}
+  ]}
+ ],
+ "sections": [
+  {"title": "Agent runs", "items": [
+   "Checker: no new report since 1 Dec (idle); last findings 27 Nov.",
+   "Grid (2 Dec, 3 Dec): researcher 07:15 ✓ ✓, 15:15 ✗ (2 Dec: no report; most likely the weekly limit, before the 17:59 reset); curator 07:35 ✓ ✗ (3 Dec: blocked, asking where to release); conductor 08:45 ✓ ✓, 17:00 late (reached me at 21:16).",
+   "Researcher this morning: 1 capture; it could not find the curator's gaps list (same cause). Curator: nothing to commission today, so nothing lost yet.",
+   "From today the writing loop runs once a day, mornings (standing answer 110). Your desks have 73 articles live (on the WebSumit-Edition site)."
+  ]},
+  {"title": "Usage & Checks", "items": [
+   "New week since Wed 2 Dec 18:00: about 1.0 million ledger tokens, about 4% (estimate; working figure 25 million until your next reading). Last week most likely ran out on Wednesday afternoon, just before the reset.",
+   "decisions.md: one change, mine (standing answer 110). Keys: none new for your agents. Gmail: nothing."
+  ]}
+ ],
+ "next": ["Your word on the newsroom repository", "Friday 4 Dec: internal journalist 14:30"],
+ "sources": ["people/vicky/reports/*.md and both newsroom repositories since 2 Dec 08:45", "people/vicky/tools/tally.py"]
+}
