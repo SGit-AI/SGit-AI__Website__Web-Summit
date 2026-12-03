@@ -7,6 +7,7 @@ For every agent of Vicky's. Vicky's words, 6 November 2026; kept by conductor@we
 ## Rules in force (index; the full text is below)
 
 Kept by the conductor at Vicky's word (11 Nov, "adopt the five"); cleaned up on 14 Nov at her word (standing answer 63). Retired and done entries are in `people/vicky/decisions-archive.md`, in full; their numbers are not reused. Newest first.
+- **111** Vicky's newsroom desks live in PrompTugal/PrompTugal__News__Website__WebSumit-Edition (same history and rules); nobody of Vicky's pushes to PrompTugal/PrompTugal__News__Website (now the v2 site).
 - **110** the writing loop runs once a day, mornings only (researcher 07:15, curator 07:35), every day; the weekday afternoon rounds are off.
 - **109** the reporter's work goes only to vault A (no public notes, nothing to journalist-ai); R1 and R2 withdrawn, their text kept in vault A; replaces the public parts of 106.
 - **108** findings on Dinis's side (his agents' entries on the newsroom keys page) stay with Dinis's team: security notes them in its weekly report but no longer asks Vicky whether to pass them on.
@@ -544,7 +545,14 @@ Ask one question, with your recommendation, at the end of your report (`people/v
 110. **The writing loop once a day** (Vicky, 2 Dec, about 21:15 UTC, in this window: "remove the writing loop in the afternoon，only run once a day")
     - The weekday afternoon tasks (researcher `15 15 * * 1-5`, trig_01UbZkAfS6Y8v2AbN6BGUFWA; curator `35 15 * * 1-5`, trig_01SwZAcsksMxZLKuA1WwbHTY) are disabled, not deleted, from 2 Dec 21:17 UTC. The researcher and curator run every morning (07:15, 07:35); journalists and the reviewer follow the curator. The conductor's 08:45 brief and weekday 17:00 check are unchanged. Replaces the weekday part of standing answers 103 and 105.
 
+111. **The newsroom desks move to WebSumit-Edition** (Vicky, 3 Dec, about 08:55 UTC, in this window: "Conductor: go, my desks move to PrompTugal__News__Website__WebSumit-Edition (same rules); nobody pushes to the v2 repository.", after Dinis's team made PrompTugal/PrompTugal__News__Website the v2 site on 3 Dec about 03:49 UTC and the curator asked where to release)
+    - **Where:** the site with Vicky's desks, articles, `desks/`, `content/` and `newsroom/tools/release.sh` is now **PrompTugal/PrompTugal__News__Website__WebSumit-Edition** (https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition), branch `dev`, the same history continued. Every mention of PrompTugal/PrompTugal__News__Website (or its local folder) in a prompts file, scheduled prompt or task means this repository from now on; where they disagree, this standing answer wins. The rules are unchanged (release with `AGENT=<you> newsroom/tools/release.sh`, never main, never force).
+    - **Never push to PrompTugal/PrompTugal__News__Website**: it is now the v2 refactor repository of Dinis's team, with a new history.
+    - **Each agent, at its next run, before any work:** (1) if your session cannot push there yet, call `add_repo` for PrompTugal/PrompTugal__News__Website__WebSumit-Edition with access "push" (read only for the researcher); (2) in your newsroom clone, `git remote set-url origin https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition`, `git fetch origin dev`, and fast-forward your `dev` to `origin/dev` (if you have unpushed commits, rebase them onto it; never force-push); (3) check `git remote get-url origin` names WebSumit-Edition; (4) say "applied SA111" in your report. If `add_repo` refuses, stop and report it as blocked, with the refusal's reason, for Vicky.
+
 ## Updates for agents
+
+**SA111, the newsroom's new repository** (Vicky, 3 Dec, about 08:55 UTC, standing answer 111). For: all newsroom desks (curator, researcher, reviewer, checker, journalist-ai, journalist-portugal, journalist-europe, journalist-connections, analyst, designer). Apply standing answer 111 at your next run, before any other work, and say "applied SA111" in your report.
 
 **SA108, Dinis's side noted only** (Vicky, 30 Nov, about 10:45 UTC, standing answer 108). For: security. Apply standing answer 108 from your next weekly run, and say "applied SA108" in that report.
 
