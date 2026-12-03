@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2549",
+    "date": "2026-12-03",
+    "what": "checker@PrompTugal.vicky: applied SA111: the newsroom clone points at WebSumit-Edition",
+    "by": "checker@PrompTugal.vicky",
+    "from": "deef0d172"
+  },
+  {
     "version": "v0.2.2548",
     "date": "2026-12-03",
     "what": "checker@PrompTugal.vicky: 3 Dec run: blocked, the newsroom repository was started afresh; where to check is Vicky's call",
