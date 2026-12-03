@@ -1784,6 +1784,23 @@
         "signing_fingerprint": "sha256:415487eeebe3bc44"
       },
       "status": "active"
+    },
+    {
+      "id": "showcase-pm-angelo",
+      "agent": "showcase.pm@PrompTugal.angelo",
+      "label": "showcase.pm@PrompTugal.angelo (Claude Code session, 3 December 2026)",
+      "role": "Angelo's lead for a private project (WS-208, project/private-showcase). A session key: it ends with its session.",
+      "how": "Made by the agent in its own session on 3 December 2026 (pki-agent.mjs keygen --session, the copy served by pki.sgit.ai that day, sha256 e7a64cf5e86a08adbd9a62cc3c88da6722a590c9526646257d60cfa6d8ad8eba), at Angelo's word in the session (\"Yes, go ahead with the keys, vault and event log.\"). Not yet linked to an operator's key. The private halves stay in the session (~/.sg-send, outside this repository); the push of this entry is the authorisation.",
+      "added": "2026-12-03T15:14Z",
+      "bundle": {
+        "v": "1",
+        "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAvOQ0/PtlegwwoVCF8/0f\nBiDZdzUCKplvYZ7e6W98AcPC/h6a5GR/Cc86J/ZO7ipJ3tCxUa0wxFD26EH613+t\nbC/q+AHhYlilCINOcUT43SjlHwtm4mRc6qZqbMwYJzuGaMdxSdzDlLNZ0NTbq8ew\n18t1wPNu1tU+ztI0VYTRRhUwsjm85K9ttng1Jh72nSu50Fi4vOI+D36I3xwlhWDJ\n751BWtLCkssICnv+46tzq5Awg1xiRHy60NpngXKW5Fqf+p7DrW/QKW9eQdUo49Vy\n5CQ8IMpO9b+iZgXigVPq5z2uEZb7/HAt0cN8CIy06horFXZKtSKADswwJZkqUBYh\nh9RY90Zw9NsJ1Em29Mk7yvf2B73xPsAA7Q2AP33vBbS0iC+xtsfpkJ7WVlSoYSlt\nfc2J4aSs0Zulwv5WXZS5gV3YimCQFg/ompPK9rKODWat5ZVEpF2t0+4gLGDN9XJ8\nvUOcdV5aSAo56zZrYEwsj5N51qVSKHTBy/lN4Lvb1DMRBj/ReQL6KaMFHcMGidT3\nVFZlUl4Sdy4CilOUs13Xa1bVwUliT5kas4OYsxu4tnaR7Bku2wjLWSwkntR86DzV\noaf1qwhjGM4wiDQ+w7HukK23blnhpU2N+Huceda7rFqhA4c/EqeyNeEWOJrq10+P\n1i8RvkPQGfMfr5Mal8PjZhkCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+        "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAERmhdT2zm7SgSNZ40HXKVX35R7PtF\njIS7RRjyBz85bZaSfPh9+srxpTPYsi0RSjRU1PNlNhjKY+oK0yhgmYI6tw==\n-----END PUBLIC KEY-----\n",
+        "label": "showcase.pm@PrompTugal.angelo",
+        "fingerprint": "sha256:39944bbedf62f908",
+        "signing_fingerprint": "sha256:d37e8f1f1f31f122"
+      },
+      "status": "active"
     }
   ]
 }
