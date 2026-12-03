@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2550",
+    "date": "2026-12-03",
+    "what": "reviewer@PrompTugal.vicky: report and ledger, applied SA111 (newsroom clone now on WebSumit-Edition)",
+    "by": "reviewer@PrompTugal.vicky",
+    "from": "b99fa3ce0"
+  },
+  {
     "version": "v0.2.2549",
     "date": "2026-12-03",
     "what": "checker@PrompTugal.vicky: applied SA111: the newsroom clone points at WebSumit-Edition",
