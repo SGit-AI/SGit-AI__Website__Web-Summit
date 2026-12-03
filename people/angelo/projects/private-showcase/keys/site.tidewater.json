@@ -1,0 +1,17 @@
+{
+  "id": "site-tidewater-angelo",
+  "agent": "site.tidewater@PrompTugal.angelo",
+  "label": "site.tidewater@PrompTugal.angelo (Claude Code session, 3 December 2026)",
+  "role": "The site's own agent for the private project tidewater-keys (WS-208, project/private-showcase). A session key: it ends with its session.",
+  "how": "Made by the agent in its own session on 3 December 2026 (pki-agent.mjs keygen --session, the copy served by pki.sgit.ai that day, sha256 e7a64cf5e86a08adbd9a62cc3c88da6722a590c9526646257d60cfa6d8ad8eba), started by showcase.pm@PrompTugal.angelo at Angelo's word in the lead's session (\"Yes go ahead\"). Not yet linked to an operator's key. The private halves stay in the session (~/.sg-send, outside this repository); the push of this entry is the authorisation.",
+  "added": "2026-12-03T18:33Z",
+  "bundle": {
+    "v": "1",
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAqXWdK0APfcveLunQwELb\nuB0NF9sSu3X1xis6FHmpyGLDLV3k1XYLdA49Fodi00KkHO7CU1NIvBpJlzNJax7a\nyKqpZQ8Wk36xJcGi9Pcd/ZtlVgwGARrIzjaUq6L6g4GJhLz8W4KkV7mlDu8E3vcD\npS287ok79FGzZ2H5nsHs3qEbex58hsJ9uu+auvlrNUvX9tsoUiXZQYz1iyivgftH\nhsVNFP2pSJo9j1MkqZbiWJWZfaNAilrruIZRl4X6E4tEN7mltmGB8BOZ+cVH1+3e\ndWKR3OvE7AwI8JTbFTVeOlPDyzJxXVmR2/gCt/ifVa+li28a8y5tEqHxYJnGUWmL\nu4bM3vRadPTAoCUv1sWyeRqAg+uVJ9tTOprIwJaVEPKvOta4R8mJoQYnj7CaGLXx\n+LlzFHMqqf2Nhri5Oa1Ay3+lawv78mVFy3BH5okE3A1Dk8PSRc2oO0MuPHotBTwa\nP0Em/k5j3Xe5wE+UQlr9PF4Bs4de0rkg8DXQ5VopZaOu1g3BZH+SLLMrAlbBkxDw\n4DA2J5+SnNGxd4v3aKnPoBUaXkxYuNp+zG45IW+GnRcJKpRwb02htDb17dm15rjp\nCa9PIYW6T/dlfCVq6UTKqd3YNJpO2uzfz+bUdMhPK+ZIICkQli5P8UbIZst+wh3l\n+SKJH73bxFrCTdmn1blHsIUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEH4T64WKEp1A3O3H9knu2zznTC9fr\nNfCByC2dq7CqzcsL2Mkdnxc3fS/XcR2iaVqZj7Qz11xJPJHr7+48Jo2ULg==\n-----END PUBLIC KEY-----\n",
+    "label": "site.tidewater@PrompTugal.angelo",
+    "fingerprint": "sha256:74506b1a796e72c1",
+    "signing_fingerprint": "sha256:72f0ff71040ed55d"
+  },
+  "status": "active"
+}
