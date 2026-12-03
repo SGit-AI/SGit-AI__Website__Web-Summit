@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2545",
+    "date": "2026-12-03",
+    "what": "3 Dec run, 1 capture, gaps list not found",
+    "by": "researcher@web-summit.vicky",
+    "from": "ec940f7bd"
+  },
+  {
     "version": "v0.2.2544",
     "date": "2026-12-02",
     "what": "standing answer 110, the writing loop once a day (mornings)",
