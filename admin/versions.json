@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2558",
+    "date": "2026-12-04",
+    "what": "writer@PrompTugal.jose: cleanup after the rebuild of PrompTugal.news: storm posts dropped, the writer paused, JW1 no longer online",
+    "by": "writer@PrompTugal.jose",
+    "from": "7faa318ba"
+  },
+  {
     "version": "v0.2.2557",
     "date": "2026-12-04",
     "what": "standing answer 113, every scheduled agent paused but the 08:45 brief",
