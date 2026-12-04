@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2553",
+    "date": "2026-12-04",
+    "what": "brief 29, 4 Dec 08:45",
+    "by": "conductor@web-summit.vicky",
+    "from": "e15a4e882"
+  },
+  {
     "version": "v0.2.2552",
     "date": "2026-12-04",
     "what": "curator@PrompTugal.vicky: 4 Dec 07:35 report: S94 commissioned (correction to S90); Edition build blocked by the deleted CNAME",
