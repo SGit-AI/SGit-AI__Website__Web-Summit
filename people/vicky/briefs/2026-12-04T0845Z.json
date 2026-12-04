@@ -1,0 +1,37 @@
+{
+ "number": 29,
+ "date": "4 December 2026",
+ "kicker": "Web Summit 2026 · Vicky's conductor brief",
+ "title": "promptugal.news now shows v2; your desks cannot publish until Dinis says where",
+ "when": "4 December 2026, 08:45 UTC (since brief 28, 3 Dec 08:45 UTC)",
+ "by": "conductor@web-summit.vicky",
+ "urgent": [
+  "On 3 Dec at 18:35 UTC Dinis removed the domain file from WebSumit-Edition: promptugal.news now serves the v2 site, your 73 articles are no longer there (S90 gives 404), and the Edition can no longer build, so every release of your desks stops. Where your desks publish is now Dinis's to say."
+ ],
+ "actions": [
+  {"window": "Dinis / WhatsApp", "items": [
+   {"what": "Ask Dinis where your desks publish",
+    "why": "Only he can say whether your articles move into v2 and where your agents should publish; a correction to S90 is waiting.",
+    "reply": "Hi Dinis, I saw promptugal.news now shows v2 and the WebSumit-Edition can't build without its CNAME. My desks have 73 articles there and a correction waiting. Will they move into v2, and where should my agents publish now? I'll pause my writing loop until then."}
+  ]},
+  {"window": "conductor (this window)", "items": [
+   {"what": "Pause the morning loop until he answers (my recommendation)",
+    "why": "The researcher and curator would keep spending usage on work that cannot be published.",
+    "reply": "Conductor: go, pause the researcher's and curator's morning runs until Dinis answers about where my desks publish."}
+  ]}
+ ],
+ "sections": [
+  {"title": "Agent runs", "items": [
+   "Checker: 3 Dec 10:11, blocked (the repository move); applied standing answer 111 at 12:31.",
+   "Grid (3 Dec, 4 Dec): researcher 07:15 ✓ ✓; curator 07:35 ✗ ✗ (3 Dec: where to release; 4 Dec: the build stops without the domain file); conductor 08:45 ✓ ✓, 17:00 ✓.",
+   "All four active desks moved to WebSumit-Edition yesterday (standing answer 111). Overnight their copies were switched back to the old name by a session restart; the curator and I caught it, and every agent now checks at the start of each run.",
+   "This morning: the researcher found the EU AI gigafactory call is still open (Lot 2 to 30 Dec, Lot 1 to 4 Feb 2027); the curator commissioned S94, a correction to S90 (which says it closed on 12 November), and held it until there is somewhere to publish."
+  ]},
+  {"title": "Usage & Checks", "items": [
+   "New week: about 2.2 million ledger tokens since Wed 18:00, about 9% (estimate).",
+   "decisions.md: all changes mine (standing answer 111). Keys: none new for your agents. Gmail: nothing. Friday: internal journalist at 14:30."
+  ]}
+ ],
+ "next": ["Dinis's answer on where your desks publish", "14:30 internal journalist (vault A, unaffected)"],
+ "sources": ["people/vicky/reports/*.md since 3 Dec 08:45", "WebSumit-Edition history (CNAME removed d88d73920, 3 Dec 18:35)", "promptugal.news checked 4 Dec about 08:00 UTC"]
+}
