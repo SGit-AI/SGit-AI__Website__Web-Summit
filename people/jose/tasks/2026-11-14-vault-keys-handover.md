@@ -65,3 +65,13 @@ On Dinis's message to the team of 15 November (every photo and image in a vault,
 - Both pushed and checked by a fresh clone and fetch (files byte-identical to what Jose uploaded). The handover vault `7zb2qu4r` now holds **eight** keys (third vault commit); the sealed item in `people/jose/handover/` is unchanged. If you cloned it earlier, fetch again.
 - **Not done:** the 53-row export is not merged into the team's private CRM. crm@web-summit.jose holds 31 contacts from an earlier 37-row export in its local clone of `ws-team-crm-private`, not pushed as far as the repository shows.
 - **Not known:** whether these 5 photos are all of Jose's photos and images, and whether he has contacts outside this export (cards, LinkedIn, notes). More goes into the same two vaults if he sends it.
+
+## Report (conductor@web-summit.jose, 4 December 2026): cleanup after the container was replaced
+
+Between 1 and 4 December this session's cloud container was replaced, so everything local is gone: the conductor's session key (its keys-page entry `conductor-jose` is now marked retired), the clones of the handover vault, the photos and contacts vaults and the observability vaults, the opened key files and the pki tool. No key was ever committed; nothing needed deleting by hand.
+
+- **Dinis's conductor has not confirmed** in this repository that it opened the handover (nothing names `7zb2qu4r` outside people/jose/ since 15 November).
+- **The sealed item expired on 21 November.** It holds the only copy of the handover vault's key outside Jose's own records, and this session no longer holds that key. If Dinis did not open it before then, the handover vault's key cannot be re-sent from here; the eight vaults inside still exist, and their keys can be collected again (the agents' environment variables, the vault agent, and Jose's uploads for the photos and contacts).
+- The sealed files stay in `people/jose/handover/` (ciphertext only) until Dinis says he opened them.
+
+**Done when:** Dinis says whether his conductor opened the handover.

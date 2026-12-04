@@ -204,7 +204,8 @@
         "label": "conductor@web-summit.jose (Claude Code session)",
         "fingerprint": "sha256:5dc78b978e0a1750",
         "signing_fingerprint": "sha256:006ceb9a9e3febbe"
-      }
+      },
+      "status": "retired: its private half was lost when this session's cloud container was replaced (between 1 and 4 December 2026); sign or seal nothing to it. A new conductor session makes and publishes its own key."
     },
     {
       "id": "dashboard-jose",
