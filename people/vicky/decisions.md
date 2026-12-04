@@ -7,6 +7,7 @@ For every agent of Vicky's. Vicky's words, 6 November 2026; kept by conductor@we
 ## Rules in force (index; the full text is below)
 
 Kept by the conductor at Vicky's word (11 Nov, "adopt the five"); cleaned up on 14 Nov at her word (standing answer 63). Retired and done entries are in `people/vicky/decisions-archive.md`, in full; their numbers are not reused. Newest first.
+- **113** all scheduled agents paused except the conductor's 08:45 brief: checker, analyst, security, scout, the internal journalist and the conductor's 17:00 check are off (not deleted).
 - **112** the researcher's and curator's morning runs are paused until Dinis says where Vicky's desks publish (promptugal.news now serves the v2 site).
 - **111** Vicky's newsroom desks live in PrompTugal/PrompTugal__News__Website__WebSumit-Edition (same history and rules); nobody of Vicky's pushes to PrompTugal/PrompTugal__News__Website (now the v2 site).
 - **110** the writing loop runs once a day, mornings only (researcher 07:15, curator 07:35), every day; the weekday afternoon rounds are off.
@@ -553,6 +554,9 @@ Ask one question, with your recommendation, at the end of your report (`people/v
 
 112. **The morning loop paused** (Vicky, 4 Dec, about 20:00 UTC, in this window: "Conductor: go, pause the researcher's and curator's morning runs until Dinis answers about where my desks publish.", after Dinis removed the domain file from WebSumit-Edition on 3 Dec 18:35 UTC, so promptugal.news serves the v2 site and the Edition cannot build)
     - The researcher's (trig_01KV2FctiUnh6ratBLVcsfSj) and curator's (trig_01QqwpxE9hhp5rwuxSS9D9ZF) tasks are disabled, not deleted, from 4 Dec 19:59 UTC; the weekday afternoon tasks stay off (standing answer 110). Journalists and the reviewer have no work until then. S94 (a correction to S90) waits with the curator. They come back at Vicky's word once Dinis has said where her desks publish. The conductor's brief and check, the checker, security, scout, the analyst and the internal journalist are unchanged.
+
+113. **Everything paused but the morning brief** (Vicky, 4 Dec, about 20:10 UTC, in this window: "I think you can pause all the other agents for now." then "Conductor: go, pause the checker, analyst, security, scout and internal journalist, and your 17:00 check; keep your 08:45 brief.")
+    - Disabled, not deleted, from 4 Dec 20:11 UTC: checker (trig_01Fn672SH89TL4RcvCvEMQUA), analyst (trig_016v5vLsbJmtodXqcbkoCfZb), security (trig_01Rk6xMaWjfg2saF3GHYAKYa), scout (trig_01H1P9CwiciQNftmoE4AghcQ), internal journalist (trig_01KeX5jT1EuFgvaRa2c5UnWN) and the conductor's 17:00 check (trig_0193yADRBj3qQjo6qPbEr4Hh); with standing answer 112, the researcher and curator too. Only the conductor's 08:45 brief runs. Agents on demand (journalists, reviewer, designer, inbox, reporter) run only when Vicky asks. Each comes back at Vicky's word.
 
 ## Updates for agents
 
