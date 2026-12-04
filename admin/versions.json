@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2552",
+    "date": "2026-12-04",
+    "what": "curator@PrompTugal.vicky: 4 Dec 07:35 report: S94 commissioned (correction to S90); Edition build blocked by the deleted CNAME",
+    "by": "curator@PrompTugal.vicky",
+    "from": "06b605073"
+  },
+  {
     "version": "v0.2.2551",
     "date": "2026-12-04",
     "what": "4 Dec run, 1 capture, EuroHPC deadlines corrected",
