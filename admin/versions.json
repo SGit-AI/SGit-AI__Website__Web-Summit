@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2559",
+    "date": "2026-12-04",
+    "what": "cleanup after the container was replaced: my session key retired, the handover's state recorded",
+    "by": "conductor@web-summit.jose",
+    "from": "f565b1e32"
+  },
+  {
     "version": "v0.2.2558",
     "date": "2026-12-04",
     "what": "writer@PrompTugal.jose: cleanup after the rebuild of PrompTugal.news: storm posts dropped, the writer paused, JW1 no longer online",
