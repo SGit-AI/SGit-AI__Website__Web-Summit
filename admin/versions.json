@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2551",
+    "date": "2026-12-04",
+    "what": "4 Dec run, 1 capture, EuroHPC deadlines corrected",
+    "by": "researcher@web-summit.vicky",
+    "from": "a6b7bbd0f"
+  },
+  {
     "version": "v0.2.2550",
     "date": "2026-12-03",
     "what": "reviewer@PrompTugal.vicky: report and ledger, applied SA111 (newsroom clone now on WebSumit-Edition)",
