@@ -7,6 +7,7 @@ For every agent of Vicky's. Vicky's words, 6 November 2026; kept by conductor@we
 ## Rules in force (index; the full text is below)
 
 Kept by the conductor at Vicky's word (11 Nov, "adopt the five"); cleaned up on 14 Nov at her word (standing answer 63). Retired and done entries are in `people/vicky/decisions-archive.md`, in full; their numbers are not reused. Newest first.
+- **112** the researcher's and curator's morning runs are paused until Dinis says where Vicky's desks publish (promptugal.news now serves the v2 site).
 - **111** Vicky's newsroom desks live in PrompTugal/PrompTugal__News__Website__WebSumit-Edition (same history and rules); nobody of Vicky's pushes to PrompTugal/PrompTugal__News__Website (now the v2 site).
 - **110** the writing loop runs once a day, mornings only (researcher 07:15, curator 07:35), every day; the weekday afternoon rounds are off.
 - **109** the reporter's work goes only to vault A (no public notes, nothing to journalist-ai); R1 and R2 withdrawn, their text kept in vault A; replaces the public parts of 106.
@@ -549,6 +550,9 @@ Ask one question, with your recommendation, at the end of your report (`people/v
     - **Where:** the site with Vicky's desks, articles, `desks/`, `content/` and `newsroom/tools/release.sh` is now **PrompTugal/PrompTugal__News__Website__WebSumit-Edition** (https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition), branch `dev`, the same history continued. Every mention of PrompTugal/PrompTugal__News__Website (or its local folder) in a prompts file, scheduled prompt or task means this repository from now on; where they disagree, this standing answer wins. The rules are unchanged (release with `AGENT=<you> newsroom/tools/release.sh`, never main, never force).
     - **Never push to PrompTugal/PrompTugal__News__Website**: it is now the v2 refactor repository of Dinis's team, with a new history.
     - **Each agent, at its next run, before any work:** (1) if your session cannot push there yet, call `add_repo` for PrompTugal/PrompTugal__News__Website__WebSumit-Edition with access "push" (read only for the researcher); (2) in your newsroom clone, `git remote set-url origin https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition`, `git fetch origin dev`, and fast-forward your `dev` to `origin/dev` (if you have unpushed commits, rebase them onto it; never force-push); (3) check `git remote get-url origin` names WebSumit-Edition; (4) say "applied SA111" in your report. If `add_repo` refuses, stop and report it as blocked, with the refusal's reason, for Vicky.
+
+112. **The morning loop paused** (Vicky, 4 Dec, about 20:00 UTC, in this window: "Conductor: go, pause the researcher's and curator's morning runs until Dinis answers about where my desks publish.", after Dinis removed the domain file from WebSumit-Edition on 3 Dec 18:35 UTC, so promptugal.news serves the v2 site and the Edition cannot build)
+    - The researcher's (trig_01KV2FctiUnh6ratBLVcsfSj) and curator's (trig_01QqwpxE9hhp5rwuxSS9D9ZF) tasks are disabled, not deleted, from 4 Dec 19:59 UTC; the weekday afternoon tasks stay off (standing answer 110). Journalists and the reviewer have no work until then. S94 (a correction to S90) waits with the curator. They come back at Vicky's word once Dinis has said where her desks publish. The conductor's brief and check, the checker, security, scout, the analyst and the internal journalist are unchanged.
 
 ## Updates for agents
 
