@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2560",
+    "date": "2026-12-04",
+    "what": "paused at Jose's word; my scheduled task disabled",
+    "by": "dashboard@web-summit.jose",
+    "from": "28368200a"
+  },
+  {
     "version": "v0.2.2559",
     "date": "2026-12-04",
     "what": "cleanup after the container was replaced: my session key retired, the handover's state recorded",
