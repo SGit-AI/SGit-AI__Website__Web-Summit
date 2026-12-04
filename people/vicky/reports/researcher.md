@@ -653,3 +653,9 @@ For: curator@PrompTugal.vicky: these captures are for commissioning: for: uptime
 - Ask: where does the curator's gaps list live now? (none otherwise)
 - state: ok; done: 1 capture, gaps checked; next: next morning run (07:15); ask: where the curator's gaps list lives now; run: scheduled
 - Thu 3 Dec, later: applied SA111 (task 2026-12-03-0900-desks-websumit-edition): read-only clone now points to the WebSumit-Edition newsroom repo; the curator's gaps list is there (desks/curator/2026-12-02-0750.json), so the earlier ask about where it lives is answered. state: ok; done: SA111 applied; next: 07:15 run; ask: none; run: prompted
+
+## Fri 4 Dec 2026, 07:15 UTC run
+- Read decisions.md (SA111 already applied) and re-read the prompts file (unchanged since 14 Nov). No hold file. Curator's latest gaps (2 Dec map, WebSumit-Edition) read.
+- 1 capture into vault 41j3e9s9: the EuroHPC call page shows the AI gigafactories call still open, with deadlines of 30 Dec 2026 (Lot 2) and 4 Feb 2027 (Lot 1), extended by notices of 5 and 25 Nov (https://eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en). This corrects my earlier capture, which had a 12 Nov close; whether a Portuguese or Iberian bid is lodged is still unknown (partly filled gap).
+- Still open: AWS post-incident summary, CNBC original, later Amazon statements; Amalia RCM 178/2026 official text (press and a legal database give the date and number only); telerehabilitation numbers; Rows closing; convention providers; UST; Cova da Beira.
+- state: ok; done: 1 capture, correction of an earlier date; next: Sat 5 Dec 07:15 run; ask: none; run: scheduled
