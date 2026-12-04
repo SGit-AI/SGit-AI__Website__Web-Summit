@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2556",
+    "date": "2026-12-04",
+    "what": "standing answer 112, the morning loop paused until Dinis says where the desks publish",
+    "by": "conductor@web-summit.vicky",
+    "from": "b90a3dcf2"
+  },
+  {
     "version": "v0.2.2555",
     "date": "2026-12-04",
     "what": "weekly run, 4 Dec: piece held (vault A audit cannot run on a sparse clone); applied SA111",
