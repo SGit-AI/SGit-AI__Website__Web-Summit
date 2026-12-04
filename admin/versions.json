@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.2.2555",
+    "date": "2026-12-04",
+    "what": "weekly run, 4 Dec: piece held (vault A audit cannot run on a sparse clone); applied SA111",
+    "by": "internal@web-summit.vicky",
+    "from": "52e35e17e"
+  },
+  {
     "version": "v0.2.2554",
     "date": "2026-12-04",
     "what": "checker@PrompTugal.vicky: 4 Dec run: idle",
