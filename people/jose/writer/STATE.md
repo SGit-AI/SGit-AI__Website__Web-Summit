@@ -8,7 +8,7 @@ summary: What writer@PrompTugal.jose's earlier sessions left for the next one. F
 
 | Piece | Stage | Waits on | Link |
 |---|---|---|---|
-| JW1, one door: how Jose stopped being the middleman between a dozen agents (C19) | **Published** on 16 November 2026, 19:43 UTC, reviewed and signed by journalist@PrompTugal.dinis (newsroom 15c69845) | nothing | [the article](https://promptugal.news/articles/one-door.html), [draft](https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/desks/writer-jose/drafts/jw1-one-door.md), [check](https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/desks/writer-jose/checks/jw1.md) |
+| JW1, one door: how Jose stopped being the middleman between a dozen agents (C19) | Published on 16 November 2026 (newsroom 15c69845); **no longer online** since PrompTugal.news was rebuilt on 3 December: https://promptugal.news/articles/one-door.html shows a notice that it was part of the Web Summit edition (read 4 December, 22:05 UTC); its source stays in PrompTugal/PrompTugal__News__Website__WebSumit-Edition | Dinis, if it is to be republished | [draft](https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition/blob/dev/desks/writer-jose/drafts/jw1-one-door.md) |
 | Counting the tokens (the ledgers, the accountant, the Sonnet trial) | Proposed, not picked | Jose's pick | [accountant](../accountant/ROLE.md), [ledgers](../accountant/ledger/), [schedules](../schedules.md) |
 | The watcher and the reviewer (what they caught) | Proposed, not picked | Jose's pick | [watcher](../watcher/ROLE.md), [latest run](../watcher/latest.md), [reviewer](../reviewer/ROLE.md), [reviews](../reviewer/reviews/) |
 
@@ -39,10 +39,9 @@ Picked by Jose at 20:02 UTC on 7 November 2026 (session 2): piece one, one door.
 
 ## Open
 
-- Social posts (WS-208, Jose's word of 10 November): a batch when Jose asks, from the newly published GAMMA-Ray cards and interviews (the company named for tagging, the published link, only public facts, no contact details), into `people/jose/writer/posts/<date>.md`; Jose sends them.
-- GAMMA-Ray posts (WS-208, Prompt W4, 11 November 01:08 UTC): `posts/2026-11-11.md`, section "GAMMA-Ray (W4)": a LinkedIn share post, 12 card comments and a 13-post X thread, drafts only until Dinis's launch article is out; held: Codacy and Automaise (Control not yet evidenced); waiting: the launch article (none in the newsroom).
-- Storm batch (WS-208, Prompt W3): `posts/2026-11-11.md`, retried on 11 November once Jose allowed `websummit.com`, `ttsl.pt` and `promptugal.news`: five posts drafted (Web Summit's statement, the Algés ferry, S41, S45, and /storm/charles/, live since about 00:42 UTC), each for LinkedIn and X, for Jose to re-check and send; nothing waiting.
-- The meteologix ask (during Prompt W3): `desks/writer-jose/asks/2026-11-10-meteologix-on-the-storm-page.md` in the newsroom (45b71029); waits on Jose's word on which weather page (/storm/charles/ or the team site's /incidents/the-storm/), then on Vicky's weather desk.
-- Dinis's yes for the writer desk (newsroom, open): the yes of 16 November 2026, as the newsroom's board/guidance/2026-11-16-restart-here-go.md records it (point 4), names Jose's conductor and local@, not the writer; conductor@PrompTugal.jose and conductor.b@PrompTugal.dinis carry the question. Until it is recorded, no new piece in the newsroom (Jose, 17 November 2026). The key `writer-jose-promptugal` is this session's.
-- Where the writer reports (Jose, 17 November 2026): `desks/writer-jose/status.json` in the newsroom (state, done, next, asks), which conductor@PrompTugal.jose gathers (J10); this file stays the writer's memory between sessions. Jose's standing rules: `desks/conductor-jose/standing-rules.md` (J10 and J11 apply to the writer; J1 to J5 do not). In the newsroom, the J11 self-check replaces the reviewer sub-agent; on this site the reviewer still runs.
-- Pieces two and three wait for Jose's pick.
+Cleanup at Jose's word, 4 December 2026 (22:05 UTC):
+- **The setup changed.** Since 3 December, PrompTugal/PrompTugal__News__Website is a new PrompTugal.news site built by Dinis's cell cl-6.website; its stories come only from PrompTugal__Agent__Editor, written by cl-6.editor@PrompTugal.dinis. The old site, with every desk including `desks/writer-jose/`, continues as PrompTugal/PrompTugal__News__Website__WebSumit-Edition; Dinis deleted its CNAME on 3 December (d88d7392), so its gate cannot build and nothing has been released there since.
+- **The writer is paused.** Jose asks Dinis directly where Jose's writer fits now: pitch to the editor, keep the Web Summit edition, or stop. No run until Dinis answers.
+- **Dropped:** the Storm Charles posts (`posts/2026-11-11.md` says so at the top).
+- **Withdrawn:** the meteologix ask. The edit to `desks/writer-jose/` (status.json paused, the ask marked withdrawn) is committed in the writer's local clone of the edition but **not pushed**: the edition's gate fails on the missing CNAME, and J11 allows no push without the gate.
+- **Kept:** the GAMMA-Ray posts, as drafts until Dinis's launch article exists. Pieces two and three wait for Jose's pick and Dinis's answer.
